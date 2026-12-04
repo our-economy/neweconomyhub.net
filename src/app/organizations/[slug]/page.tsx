@@ -5,6 +5,7 @@ import {
   ProvenanceNote,
   TagList,
   geoLabel,
+  NewTabHint,
 } from "@/components/ContentMeta";
 import { PastEventList } from "@/components/PastEventList";
 import {
@@ -49,7 +50,7 @@ function ResearchCheck({ research }: { research: ResearchPass }) {
           <p className="text-sm text-zinc-600 dark:text-zinc-400">
             Found, but this site has no way to show it yet:
           </p>
-          <ul className="mt-1 list-disc pl-5 text-sm text-zinc-500 dark:text-zinc-500">
+          <ul className="mt-1 list-disc pl-5 text-sm text-zinc-500 dark:text-zinc-400">
             {research.notRepresentable.map((item) => (
               <li key={item}>{item}</li>
             ))}
@@ -58,14 +59,14 @@ function ResearchCheck({ research }: { research: ResearchPass }) {
       )}
 
       {research.notes && (
-        <p className="mt-3 text-sm text-zinc-500 dark:text-zinc-500">{research.notes}</p>
+        <p className="mt-3 text-sm text-zinc-500 dark:text-zinc-400">{research.notes}</p>
       )}
 
       <details className="mt-3">
-        <summary className="cursor-pointer text-xs text-zinc-500 hover:text-zinc-700 dark:text-zinc-500 dark:hover:text-zinc-300">
+        <summary className="cursor-pointer text-xs text-zinc-500 hover:text-zinc-700 dark:text-zinc-400 dark:hover:text-zinc-300">
           What was checked ({research.sourcesChecked.length})
         </summary>
-        <ul className="mt-2 flex flex-col gap-1 pl-1 text-xs text-zinc-500 dark:text-zinc-500">
+        <ul className="mt-2 flex flex-col gap-1 pl-1 text-xs text-zinc-500 dark:text-zinc-400">
           {research.sourcesChecked.map((source) => (
             <li key={source}>
               <a
@@ -74,7 +75,7 @@ function ResearchCheck({ research }: { research: ResearchPass }) {
                 rel="noreferrer"
                 className="break-all hover:underline"
               >
-                {source}
+                {source}<NewTabHint />
               </a>
             </li>
           ))}
@@ -91,7 +92,8 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/organizations/[slug]">) {
   const { slug } = await params;
   const org = getOrganizationBySlug(slug);
-  return { title: org ? `${org.name} · New Economy Hub` : "Organization not found" };
+  // The root layout's title template adds " · New Economy Hub".
+  return { title: org ? org.name : "Organization not found" };
 }
 
 export default async function OrganizationDetailPage({
@@ -109,12 +111,12 @@ export default async function OrganizationDetailPage({
   );
 
   return (
-    <div className="mx-auto w-full max-w-3xl flex-1 px-6 py-24 sm:px-10">
+    <div className="mx-auto w-full max-w-3xl flex-1 px-6 py-12 sm:px-10 sm:py-16">
       <Link
         href="/map"
         className="text-sm text-zinc-500 hover:underline dark:text-zinc-400"
       >
-        ← Organization map
+        <span aria-hidden="true">←</span> Organization map
       </Link>
 
       <div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
@@ -152,7 +154,7 @@ export default async function OrganizationDetailPage({
               rel="noreferrer"
               className="hover:underline"
             >
-              Visit organization site ↗
+              Visit organization site <span aria-hidden="true">↗</span><NewTabHint />
             </a>
           </>
         )}
@@ -181,7 +183,7 @@ export default async function OrganizationDetailPage({
                         rel="noreferrer"
                         className="hover:underline"
                       >
-                        {event.title}
+                        {event.title}<NewTabHint />
                       </a>
                     ) : (
                       event.title
@@ -228,7 +230,7 @@ export default async function OrganizationDetailPage({
                     rel="noreferrer"
                     className="hover:underline"
                   >
-                    {forum.name}
+                    {forum.name}<NewTabHint />
                   </a>
                 </h3>
                 <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">

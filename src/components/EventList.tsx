@@ -7,8 +7,11 @@ import {
   GeoFilterBar,
   OrganizationLinks,
   ProvenanceNote,
+  ResultCount,
+  SkipToResults,
   TagList,
   TagMenu,
+  NewTabHint,
 } from "@/components/ContentMeta";
 import type { EventCalendar, UpcomingEvent } from "@/lib/content";
 import { useContentFilters } from "@/lib/useContentFilters";
@@ -58,6 +61,7 @@ export function EventList({
   return (
     <div>
       <div className="mt-8 flex flex-col gap-3">
+        <SkipToResults />
         <ViewToggle view={view} onChange={setView} />
         <GeoFilterBar value={geo} onChange={setGeo} />
         <TagMenu tags={allTags} activeTag={tag} onChange={setTag} />
@@ -65,12 +69,14 @@ export function EventList({
           <button
             type="button"
             onClick={clear}
-            className="self-start text-xs text-zinc-500 underline hover:text-zinc-700 dark:text-zinc-400 dark:hover:text-zinc-200"
+            className="self-start py-1 text-xs text-zinc-500 underline hover:text-zinc-700 dark:text-zinc-400 dark:hover:text-zinc-200"
           >
             Clear filters
           </button>
         )}
       </div>
+
+      <ResultCount shown={filtered.length} total={events.length} noun={["event", "events"]} />
 
       {view === "calendar" ? (
         <EventCalendarView
@@ -86,11 +92,11 @@ export function EventList({
           )}
         />
       ) : filtered.length === 0 ? (
-        <p className="mt-10 text-sm text-zinc-500 dark:text-zinc-500">
+        <p className="mt-10 text-sm text-zinc-500 dark:text-zinc-400">
           No events match these filters.
         </p>
       ) : (
-        <ul className="mt-6 flex flex-col gap-4">
+        <ul className="mt-3 flex flex-col gap-4">
           {filtered.map((event) => (
             <li
               key={event.slug}
@@ -159,7 +165,7 @@ export function EventCard({
               rel="noreferrer"
               className="hover:underline"
             >
-              {event.title}
+              {event.title}<NewTabHint />
             </a>
           ) : (
             event.title
@@ -203,7 +209,7 @@ function AddToCalendar({ event }: { event: UpcomingEvent }) {
     // Only recurring events without a rule land here: their dates shift
     // month to month, so a repeating entry would put sessions on wrong days.
     return (
-      <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-500">
+      <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
         Dates vary, so there&apos;s no calendar entry — check the schedule
         above.
       </p>
@@ -213,7 +219,7 @@ function AddToCalendar({ event }: { event: UpcomingEvent }) {
     <p className="mt-3 text-sm text-zinc-500 dark:text-zinc-400">
       Add to calendar:{" "}
       <a href={event.calendar.googleUrl} target="_blank" rel="noreferrer" className={calendarLink}>
-        Google
+        Google<NewTabHint />
       </a>
       <span aria-hidden> · </span>
       <a href={event.calendar.icsPath} download className={calendarLink}>

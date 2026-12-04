@@ -1,4 +1,5 @@
 import type { Event, OutcomeLinkKind } from "@/lib/content-types";
+import { NewTabHint } from "@/components/ContentMeta";
 import { formatDateRange } from "@/lib/event-dates";
 
 const linkLabel: Record<OutcomeLinkKind, string> = {
@@ -31,24 +32,24 @@ export function PastEventList({ events }: { events: Event[] }) {
                       rel="noreferrer"
                       className="hover:underline"
                     >
-                      {event.title}
+                      {event.title}<NewTabHint />
                     </a>
                   ) : (
                     event.title
                   )}
                 </span>
                 {cancelled && (
-                  <span className="ml-2 text-xs font-medium uppercase tracking-wide text-zinc-500">
+                  <span className="ml-2 text-xs font-medium uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
                     Cancelled
                   </span>
                 )}
               </span>
-              <span className="text-zinc-500 dark:text-zinc-500">
+              <span className="text-zinc-500 dark:text-zinc-400">
                 {formatDateRange(event.startAt, event.endAt)}
               </span>
             </div>
             {(Boolean(outcome?.links?.length) || event.archivedUrl) && (
-              <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs text-zinc-500 dark:text-zinc-500">
+              <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs text-zinc-500 dark:text-zinc-400">
                 {outcome?.links?.map((link) => (
                   <a
                     key={link.url}
@@ -57,7 +58,7 @@ export function PastEventList({ events }: { events: Event[] }) {
                     rel="noreferrer"
                     className="underline hover:text-zinc-700 dark:hover:text-zinc-300"
                   >
-                    {link.title ? `${linkLabel[link.kind]}: ${link.title}` : linkLabel[link.kind]} ↗
+                    {link.title ? `${linkLabel[link.kind]}: ${link.title}` : linkLabel[link.kind]} <span aria-hidden="true">↗</span><NewTabHint />
                   </a>
                 ))}
                 {event.archivedUrl && (
@@ -67,7 +68,7 @@ export function PastEventList({ events }: { events: Event[] }) {
                     rel="noreferrer"
                     className="underline hover:text-zinc-700 dark:hover:text-zinc-300"
                   >
-                    Archived event page ↗
+                    Archived event page <span aria-hidden="true">↗</span><NewTabHint />
                   </a>
                 )}
               </div>
