@@ -1,0 +1,28 @@
+{
+  "slug": "david-graeber",
+  "name": "David Graeber",
+  "description": "Debt: The First 5,000 Years; anthropology of value and mutual aid",
+  "tags": [
+    "money-and-finance",
+    "mutual-aid"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "affiliations": [
+    "David Graeber Institute"
+  ],
+  "links": [
+    {
+      "platform": "WEBSITE",
+      "url": "https://davidgraeber.institute/",
+      "label": "David Graeber Institute"
+    },
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/davidgraeberinst.bsky.social",
+      "label": "David Graeber Institute"
+    }
+  ],
+  "deceased": true,
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

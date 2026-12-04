@@ -1,0 +1,31 @@
+{
+  "slug": "sheila-foster",
+  "name": "Sheila Foster",
+  "description": "Urban commons, co-cities",
+  "tags": [
+    "commons",
+    "governance"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "LabGov",
+    "Columbia University"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/sheilarose.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://groundtruthdispatches.substack.com",
+      "label": "Ground Truth"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/sheilarfoster/"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

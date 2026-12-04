@@ -68,7 +68,7 @@ duplicate organizations do.
 
 ## Provenance — required, not optional
 
-Every organization/event/forum file must set:
+Every organization/event/forum/person file must set:
 
 - `sourceType`: `AI_GENERATED` if you (the agent) researched and wrote the
   content yourself; `AI_ASSISTED` if a human wrote it with your help;
@@ -227,6 +227,33 @@ Rules `validate:content` enforces, so you don't have to remember them:
 **Omit the block entirely if you didn't do the pass.** An empty or
 invented one is worse than none: it converts "unknown" into a false
 "checked."
+
+## People
+
+`content/people/` lists people to follow or read. The schema reasoning is
+in [`../docs/DATA_MODEL.md`](../docs/DATA_MODEL.md).
+
+- **Only link a channel you've confirmed belongs to this person.** Accept
+  it if any of these holds:
+  - their own website links to it;
+  - the platform bio matches their known role (this rules out namesakes);
+  - for LinkedIn, which can't be fetched, a search result whose headline
+    names their organization.
+
+  A plausible guess is not enough. Leave it out, and say so in `note` if
+  it's worth a follow-up.
+- **Check activity.** A Substack with no posts isn't worth following, so
+  leave it out. Keep an account that has been quiet for months, but put
+  the date in `note` ("Bluesky quiet since 2026-02.").
+- **Channels run by the person's organization** are fine when the person
+  has none of their own. Set `label` so readers know it's the org's account.
+- **Record a search that found nothing.** If nothing could be confirmed,
+  set `"links": []` rather than leaving the person out. Then the record
+  shows that someone looked.
+- **Tags are topics, never organization names.** Put membership in
+  `organizationSlugs` if the org has a record, otherwise in `affiliations`.
+- **No ranking.** Keep the description to what the person writes or talks
+  about, and why that's worth reading.
 
 ## Sourcing, for the human reviewer's sake
 

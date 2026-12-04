@@ -1,0 +1,19 @@
+{
+  "slug": "erik-olin-wright",
+  "name": "Erik Olin Wright",
+  "description": "Envisioning Real Utopias and How to Be an Anticapitalist in the 21st Century",
+  "tags": [
+    "economics"
+  ],
+  "geoScope": "US",
+  "links": [
+    {
+      "platform": "WEBSITE",
+      "url": "https://www.ssc.wisc.edu/~wright/",
+      "label": "His archived site"
+    }
+  ],
+  "deceased": true,
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

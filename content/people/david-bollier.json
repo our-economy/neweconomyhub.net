@@ -1,0 +1,33 @@
+{
+  "slug": "david-bollier",
+  "name": "David Bollier",
+  "description": "The commons; long-running blog and Frontiers of Commoning podcast",
+  "tags": [
+    "commons"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Schumacher Center for a New Economics"
+  ],
+  "links": [
+    {
+      "platform": "SUBSTACK",
+      "url": "https://davidbollier.substack.com"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/david-bollier-254129/"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://www.bollier.org/",
+      "label": "Blog"
+    },
+    {
+      "platform": "X",
+      "url": "https://twitter.com/davidbollier"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

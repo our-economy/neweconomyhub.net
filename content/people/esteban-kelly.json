@@ -1,0 +1,21 @@
+{
+  "slug": "esteban-kelly",
+  "name": "Esteban Kelly",
+  "description": "Worker co-ops and movement strategy",
+  "tags": [
+    "worker-cooperatives",
+    "movement-building"
+  ],
+  "geoScope": "US",
+  "organizationSlugs": [
+    "us-federation-of-worker-cooperatives"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/estebanitos.bsky.social"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

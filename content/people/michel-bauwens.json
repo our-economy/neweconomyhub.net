@@ -1,0 +1,22 @@
+{
+  "slug": "michel-bauwens",
+  "name": "Michel Bauwens",
+  "description": "Peer-to-peer production and the commons",
+  "tags": [
+    "commons",
+    "digital-commons"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "affiliations": [
+    "P2P Foundation"
+  ],
+  "links": [
+    {
+      "platform": "SUBSTACK",
+      "url": "https://4thgenerationcivilization.substack.com",
+      "label": "Fourth Generation Civilization"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

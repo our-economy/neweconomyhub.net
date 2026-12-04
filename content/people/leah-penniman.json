@@ -1,0 +1,32 @@
+{
+  "slug": "leah-penniman",
+  "name": "Leah Penniman",
+  "description": "Food sovereignty, Black farming (Farming While Black)",
+  "tags": [
+    "food-sovereignty",
+    "agriculture",
+    "racial-economic-justice"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Soul Fire Farm"
+  ],
+  "links": [
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/leah-penniman-6839025a/"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/soulfirefarm",
+      "label": "Soul Fire Farm on Instagram"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://www.soulfirefarm.org/",
+      "label": "Soul Fire Farm"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

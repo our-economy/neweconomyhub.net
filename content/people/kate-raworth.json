@@ -1,0 +1,29 @@
+{
+  "slug": "kate-raworth",
+  "name": "Kate Raworth",
+  "description": "Doughnut economics",
+  "tags": [
+    "post-growth",
+    "economics"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "organizationSlugs": [
+    "doughnut-economics-action-lab"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/kateraworth.bsky.social"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://uk.linkedin.com/in/kate-raworth-188399291"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://www.kateraworth.com/"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

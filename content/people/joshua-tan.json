@@ -1,0 +1,40 @@
+{
+  "slug": "joshua-tan",
+  "name": "Joshua Tan",
+  "description": "Governance of online communities, public AI",
+  "tags": [
+    "governance",
+    "digital-commons"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Metagov",
+    "Public AI"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/thelastjosh.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://metagov.substack.com",
+      "label": "Metagov News"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/joshuaztan/"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://publicai.substack.com",
+      "label": "Public AI newsletter"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://joshuatan.com/"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

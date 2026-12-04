@@ -12,6 +12,7 @@ import {
   getOrganizationBySlug,
   getOrganizations,
   getPastEvents,
+  getPeople,
   getUpcomingEvents,
 } from "@/lib/content";
 import { formatDateRange } from "@/lib/event-dates";
@@ -106,6 +107,9 @@ export default async function OrganizationDetailPage({
   const pastEvents = getPastEvents().filter(hostedBy);
   const forums = getForums().filter((forum) =>
     forum.organizationSlugs?.includes(org.slug),
+  );
+  const people = getPeople().filter((person) =>
+    person.organizationSlugs?.includes(org.slug),
   );
 
   return (
@@ -233,6 +237,31 @@ export default async function OrganizationDetailPage({
                 </h3>
                 <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
                   {forum.description}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {people.length > 0 && (
+        <section className="mt-10">
+          <h2 className="text-sm font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
+            People to follow
+          </h2>
+          <ul className="mt-4 flex flex-col gap-3">
+            {people.map((person) => (
+              <li
+                key={person.slug}
+                className="rounded-lg border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-950"
+              >
+                <h3 className="font-medium text-zinc-950 dark:text-zinc-50">
+                  <Link href={`/people#${person.slug}`} className="hover:underline">
+                    {person.name}
+                  </Link>
+                </h3>
+                <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
+                  {person.description}
                 </p>
               </li>
             ))}

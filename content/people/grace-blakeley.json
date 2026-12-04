@@ -1,0 +1,22 @@
+{
+  "slug": "grace-blakeley",
+  "name": "Grace Blakeley",
+  "description": "Left economics: capitalism and how to replace it",
+  "tags": [
+    "economics"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/graceblakeley.substack.com"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://graceblakeley.substack.com"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

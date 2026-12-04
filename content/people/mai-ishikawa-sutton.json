@@ -1,0 +1,30 @@
+{
+  "slug": "mai-ishikawa-sutton",
+  "name": "Mai Ishikawa Sutton",
+  "description": "Cooperative tech, DWeb, digital commons",
+  "tags": [
+    "digital-commons",
+    "platform-cooperatives"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "COMPOST Magazine",
+    "DWeb"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/mai.bsky.social"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/mai-ishikawa-sutton/"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://maisutton.net/"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

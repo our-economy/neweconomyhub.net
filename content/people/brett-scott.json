@@ -1,0 +1,27 @@
+{
+  "slug": "brett-scott",
+  "name": "Brett Scott",
+  "description": "Money, payments, cashless society",
+  "tags": [
+    "money-and-finance"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/brettscott.bsky.social"
+    },
+    {
+      "platform": "NEWSLETTER",
+      "url": "https://www.asomo.co",
+      "label": "Altered States of Monetary Consciousness"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/brettreginaldscott/"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

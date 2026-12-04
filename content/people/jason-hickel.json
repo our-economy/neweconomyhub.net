@@ -1,0 +1,35 @@
+{
+  "slug": "jason-hickel",
+  "name": "Jason Hickel",
+  "description": "Degrowth, global inequality",
+  "tags": [
+    "post-growth",
+    "inequality",
+    "economics"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "affiliations": [
+    "Universitat Autònoma de Barcelona",
+    "LSE"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/jasonhickel.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://jasonhickel.substack.com"
+    },
+    {
+      "platform": "X",
+      "url": "https://twitter.com/jasonhickel"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://www.jasonhickel.org/"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "ellen-brown",
+  "name": "Ellen Brown",
+  "description": "Public banking",
+  "tags": [
+    "money-and-finance",
+    "public-ownership"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Public Banking Institute"
+  ],
+  "links": [
+    {
+      "platform": "SUBSTACK",
+      "url": "https://ellenbrown.substack.com",
+      "label": "Web of Debt"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://ellenbrown.com/"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

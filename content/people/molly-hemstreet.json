@@ -1,0 +1,25 @@
+{
+  "slug": "molly-hemstreet",
+  "name": "Molly Hemstreet",
+  "description": "Rural worker-owned manufacturing",
+  "tags": [
+    "worker-cooperatives"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "The Industrial Commons"
+  ],
+  "links": [
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/molly-hemstreet-8a3b0043/"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/channel/UCczKBCAp4KiBm0S_X9lwosg",
+      "label": "Industrial Commons YouTube"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "rob-hopkins",
+  "name": "Rob Hopkins",
+  "description": "Transition towns, imagination",
+  "tags": [
+    "localization",
+    "climate"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "organizationSlugs": [
+    "transition-network"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/robintransition.bsky.social"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/rob-hopkins-09442948/"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://www.robhopkins.net/",
+      "label": "Site and podcast"
+    }
+  ],
+  "note": "Substack quiet since 2026-03.",
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

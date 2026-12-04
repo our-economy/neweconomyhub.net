@@ -1,0 +1,25 @@
+{
+  "slug": "neal-gorenflo",
+  "name": "Neal Gorenflo",
+  "description": "Sharing cities, commons",
+  "tags": [
+    "commons"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Shareable"
+  ],
+  "links": [
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/gorenflo/"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@ShareableNet",
+      "label": "Shareable YouTube"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

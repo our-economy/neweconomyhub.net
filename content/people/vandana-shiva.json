@@ -1,0 +1,24 @@
+{
+  "slug": "vandana-shiva",
+  "name": "Vandana Shiva",
+  "description": "Seed sovereignty, earth democracy",
+  "tags": [
+    "food-sovereignty",
+    "agriculture"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "IN",
+  "affiliations": [
+    "Navdanya"
+  ],
+  "links": [
+    {
+      "platform": "WEBSITE",
+      "url": "https://navdanya.org/",
+      "label": "Navdanya"
+    }
+  ],
+  "note": "No active personal account found.",
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "mariana-mazzucato",
+  "name": "Mariana Mazzucato",
+  "description": "Mission economy, public value",
+  "tags": [
+    "economics",
+    "public-policy"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "affiliations": [
+    "UCL Institute for Innovation and Public Purpose"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/mazzucatom.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://marianamazzucato.substack.com",
+      "label": "Mission Economics"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

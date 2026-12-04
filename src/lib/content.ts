@@ -9,7 +9,7 @@
 import fs from "fs";
 import path from "path";
 import { calendarLinks, type CalendarLinks } from "./calendar";
-import type { Event, Forum, Organization } from "./content-types";
+import type { Event, Forum, Organization, Person } from "./content-types";
 import {
   eventInstant,
   formatEventWhen,
@@ -45,6 +45,10 @@ export function getEvents(): Event[] {
 
 export function getForums(): Forum[] {
   return readJsonDir<Forum>("forums").sort((a, b) => a.name.localeCompare(b.name));
+}
+
+export function getPeople(): Person[] {
+  return readJsonDir<Person>("people").sort((a, b) => a.name.localeCompare(b.name));
 }
 
 export function getOrganizationBySlug(slug: string): Organization | undefined {

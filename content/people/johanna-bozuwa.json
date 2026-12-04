@@ -1,0 +1,30 @@
+{
+  "slug": "johanna-bozuwa",
+  "name": "Johanna Bozuwa",
+  "description": "Public and democratic energy",
+  "tags": [
+    "public-ownership",
+    "climate"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Climate and Community Institute"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/jbozuwa.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://climatecommunityinstitute.substack.com",
+      "label": "CCI Substack (org)"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/johanna-bozuwa-56a21b7b/"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

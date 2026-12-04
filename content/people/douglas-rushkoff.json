@@ -1,0 +1,33 @@
+{
+  "slug": "douglas-rushkoff",
+  "name": "Douglas Rushkoff",
+  "description": "Digital economy, Team Human podcast",
+  "tags": [
+    "digital-commons",
+    "media"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Team Human"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/rushkoff.com"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://rushkoff.substack.com"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/rushkoff/"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/c/douglasrushkoff"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

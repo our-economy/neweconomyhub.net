@@ -1,0 +1,30 @@
+{
+  "slug": "neil-mcinroy",
+  "name": "Neil McInroy",
+  "description": "Community wealth building (\"Preston model\" architect)",
+  "tags": [
+    "community-wealth-building"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "affiliations": [
+    "The Democracy Collaborative"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/neilmcinroy.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://neilmcinroy.substack.com",
+      "label": "Community Wealth Building"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/neil-mcinroy-4942675/"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

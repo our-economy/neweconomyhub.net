@@ -95,6 +95,32 @@ fail on. It's rendered on the organization detail page, because "we looked
 and there's nothing to join here" is useful to a reader deciding where to
 spend their time.
 
+## People (`Person`)
+
+`content/people/<slug>.json` lists people worth following or reading. The
+reasoning is in DECISIONS.md (2026-12-04). In brief:
+
+- **`links`** is the point of the record. Each link has a `platform`, a
+  `url`, and an optional `label`. The label carries a newsletter's name, or
+  says the channel belongs to the person's organization ("Seed Commons on
+  X"). `[]` means channels were looked for and none could be confirmed;
+  `checkedAt` says when.
+- **`tags`** are topics, from the shared vocabulary. They are never
+  organization names.
+- **`organizationSlugs`** links people to organization records, both ways:
+  the org page lists its people. **`affiliations`** is plain text for
+  organizations with no record.
+- **`geoScope`** is where the person mainly works, so the region filter
+  works the same as everywhere else.
+- **`note`** holds caveats a follower needs, such as a dormant account or a
+  probable-but-unconfirmed match.
+- **`deceased: true`** puts someone in "Still worth reading".
+
+The validator checks that a link's host matches its platform (a `BLUESKY`
+link must be on `bsky.app`). It also rejects duplicate links and checks
+that `organizationSlugs` resolve. It warns when `checkedAt` is over a year
+old.
+
 ## Activity signals
 
 `activityLevel` (1–5) and `memberCount` on organizations/forums are
@@ -116,7 +142,7 @@ place ahead of the feature, so the first episode can't slip through.
 Next statically renders every page (`output: "export"` in
 `next.config.ts` — see DECISIONS.md). The current implementation
 (`src/lib/content.ts`) is simpler than originally planned here: it reads
-every JSON file in `content/organizations|events|forums/` into a plain
+every JSON file in `content/organizations|events|forums|people/` into a plain
 array and does sorting/filtering/joins (e.g. resolving `organizationSlugs`)
 with plain JS — no SQLite involved. That's deliberately the minimum that
 works at today's content volume (low tens of records), not a permanent

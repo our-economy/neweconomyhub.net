@@ -1,0 +1,19 @@
+{
+  "slug": "peter-kropotkin",
+  "name": "Peter Kropotkin",
+  "description": "Mutual Aid: A Factor of Evolution (1902)",
+  "tags": [
+    "mutual-aid"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "links": [
+    {
+      "platform": "WEBSITE",
+      "url": "https://theanarchistlibrary.org/library/petr-kropotkin-mutual-aid-a-factor-of-evolution",
+      "label": "Full text"
+    }
+  ],
+  "deceased": true,
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

@@ -18,7 +18,7 @@ not a finished one.
 ## Conventions specific to this repo
 
 - **Provenance is not optional.** Any content file for an Organization,
-  Event, or Forum must set `sourceType` honestly — `AI_GENERATED` when an
+  Event, Forum, or Person must set `sourceType` honestly — `AI_GENERATED` when an
   agent researched and wrote it. There is no `verified` flag: it was
   removed because the project runs no verification process it could
   describe (see `docs/DECISIONS.md`). Don't reintroduce it, or any other

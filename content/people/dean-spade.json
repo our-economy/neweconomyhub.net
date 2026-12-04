@@ -1,0 +1,18 @@
+{
+  "slug": "dean-spade",
+  "name": "Dean Spade",
+  "description": "Mutual aid",
+  "tags": [
+    "mutual-aid",
+    "movement-building"
+  ],
+  "geoScope": "US",
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/deanspade.bsky.social"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

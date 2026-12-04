@@ -1,0 +1,21 @@
+{
+  "slug": "e-f-schumacher",
+  "name": "E. F. Schumacher",
+  "description": "Small Is Beautiful",
+  "tags": [
+    "localization",
+    "economics"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "links": [
+    {
+      "platform": "WEBSITE",
+      "url": "https://centerforneweconomics.org/",
+      "label": "Schumacher Center for a New Economics"
+    }
+  ],
+  "deceased": true,
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

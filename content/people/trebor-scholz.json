@@ -1,0 +1,32 @@
+{
+  "slug": "trebor-scholz",
+  "name": "Trebor Scholz",
+  "description": "Platform cooperativism",
+  "tags": [
+    "platform-cooperatives"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "organizationSlugs": [
+    "platform-cooperativism-consortium"
+  ],
+  "affiliations": [
+    "The New School"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/trebors2025.bsky.social"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/trebor-scholz-a94b5984/"
+    },
+    {
+      "platform": "X",
+      "url": "https://twitter.com/platformcoop",
+      "label": "PCC on X"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

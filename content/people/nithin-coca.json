@@ -1,0 +1,26 @@
+{
+  "slug": "nithin-coca",
+  "name": "Nithin Coca",
+  "description": "Journalism on co-ops, environment and Asia",
+  "tags": [
+    "media",
+    "cooperative-business"
+  ],
+  "geoScope": "US",
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/nithincoca.com"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/nithincoca/"
+    },
+    {
+      "platform": "MASTODON",
+      "url": "https://social.coop/@ncoca"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

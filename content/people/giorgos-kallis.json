@@ -1,0 +1,26 @@
+{
+  "slug": "giorgos-kallis",
+  "name": "Giorgos Kallis",
+  "description": "Degrowth",
+  "tags": [
+    "post-growth",
+    "economics"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "ES",
+  "affiliations": [
+    "Universitat Autònoma de Barcelona"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/giorgoskallis.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://gkallis.substack.com"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

@@ -15,7 +15,7 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { execFileSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 
 const REPO = path.resolve(import.meta.dirname, "..");
 const VALIDATOR = path.join(REPO, "scripts/validate-content.mjs");
@@ -32,6 +32,7 @@ const writeRaw = (rel, body) => {
 const ORG = ["organizations", "agrarian-trust.json"];
 const EVENT = ["events", "worker-coop-conference-2026.json"];
 const FORUM = ["forums", "usfwc-worker-coop-slack.json"];
+const PERSON = ["people", "ann-pettifor.json"];
 
 const withResearch = (extra) => ({
   checkedAt: "2026-09-08",
@@ -46,12 +47,10 @@ function reset() {
   fs.cpSync(path.join(REPO, "content"), path.join(SANDBOX, "content"), { recursive: true });
 }
 
+// Both streams, whatever the exit code: warnings go to stderr on a passing run.
 function run() {
-  try {
-    return { code: 0, out: execFileSync("node", [VALIDATOR], { cwd: SANDBOX, encoding: "utf8", stdio: "pipe" }) };
-  } catch (e) {
-    return { code: e.status, out: (e.stdout ?? "") + (e.stderr ?? "") };
-  }
+  const r = spawnSync("node", [VALIDATOR], { cwd: SANDBOX, encoding: "utf8" });
+  return { code: r.status, out: r.stdout + r.stderr };
 }
 
 const mutate = (target, change) => () => {
@@ -133,6 +132,19 @@ const cases = [
   ["research with no sources", mutate(ORG, (o) => { o.research = withResearch({ sourcesChecked: [] }); }), 1, "auditable"],
   ["research dated in the future", mutate(ORG, (o) => { o.research = withResearch({ checkedAt: "2099-01-01" }); }), 1, "in the future"],
   ["valid research block passes", mutate(ORG, (o) => { o.research = withResearch({}); }), 0, null],
+
+  // People: links are the point of the record, so their shape is checked.
+  ["person with a verified flag", mutate(PERSON, (p) => { p.verified = true; }), 1, "was removed"],
+  ["person with no sourceType", mutate(PERSON, (p) => { delete p.sourceType; }), 1, "sourceType"],
+  ["person with links missing", mutate(PERSON, (p) => { delete p.links; }), 1, "use [] when no channel"],
+  ["person link on an unknown platform", mutate(PERSON, (p) => { p.links[0].platform = "MYSPACE"; }), 1, "platform must be one of"],
+  ["person link filed under the wrong platform", mutate(PERSON, (p) => { p.links[0].platform = "SUBSTACK"; }), 1, "filed as SUBSTACK but points at bsky.app"],
+  ["person with a duplicated link", mutate(PERSON, (p) => { p.links.push({ ...p.links[0] }); }), 1, "duplicates an earlier link"],
+  ["person with an orphaned organizationSlugs", mutate(PERSON, (p) => { p.organizationSlugs = ["prime-economics"]; }), 1, "not an organization"],
+  ["person checkedAt in the future", mutate(PERSON, (p) => { p.checkedAt = "2099-01-01"; }), 1, "in the future"],
+  ["person with stale links warns", mutate(PERSON, (p) => { p.checkedAt = "2020-01-01"; }), 0, "re-check them"],
+  ["person with no channels found passes", mutate(PERSON, (p) => { p.links = []; }), 0, null],
+  ["person tag drifting from an org tag", mutate(PERSON, (p) => { p.tags = ["worker-cooperative"]; }), 0, "near-duplicate"],
 
   // DATA_MODEL.md: an AI episode must never ship without a disclosure.
   ["AI podcast episode with no disclosure", () => writeRaw("content/podcast/ep1.json", JSON.stringify({

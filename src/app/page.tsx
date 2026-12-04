@@ -24,6 +24,12 @@ const sections: {
       "Who's active in this space, with a sense of scale and momentum.",
   },
   {
+    href: "/people",
+    title: "People to follow",
+    description:
+      "Writers, organizers, and researchers worth following, and where they publish.",
+  },
+  {
     href: "/blog",
     title: "Blog",
     comingSoon: true,
