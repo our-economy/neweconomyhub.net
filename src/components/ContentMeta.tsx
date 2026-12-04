@@ -29,6 +29,52 @@ export function OrganizationLinks({
   );
 }
 
+// For links that open in a new tab: says so to screen readers, which
+// otherwise give no warning before the page changes under them. Sighted
+// readers get the visible ↗ that these links already carry, or the context.
+export function NewTabHint() {
+  return <span className="sr-only"> (opens in new tab)</span>;
+}
+
+// The first thing in a list page's filter area: lets a keyboard user jump
+// past every filter button (two dozen or more) to the results.
+export function SkipToResults() {
+  return (
+    <a
+      href="#results"
+      className="sr-only focus:not-sr-only focus:self-start focus:rounded-md focus:bg-zinc-900 focus:px-3 focus:py-2 focus:text-sm focus:font-medium focus:text-white dark:focus:bg-zinc-50 dark:focus:text-zinc-900"
+    >
+      Skip to results
+    </a>
+  );
+}
+
+// How many items the filters leave. role="status" makes screen readers
+// announce it when it changes, so pressing a filter isn't silent. Also the
+// target of SkipToResults.
+export function ResultCount({
+  shown,
+  total,
+  noun,
+}: {
+  shown: number;
+  total: number;
+  noun: [singular: string, plural: string];
+}) {
+  const word = (n: number) => (n === 1 ? noun[0] : noun[1]);
+  return (
+    <p
+      id="results"
+      role="status"
+      className="mt-6 text-sm text-zinc-600 dark:text-zinc-400"
+    >
+      {shown === total
+        ? `${total} ${word(total)}`
+        : `Showing ${shown} of ${total} ${word(total)}`}
+    </p>
+  );
+}
+
 function TagPill({
   active,
   onClick,
@@ -40,7 +86,7 @@ function TagPill({
 }) {
   if (!onClick) {
     return (
-      <span className="rounded-full bg-zinc-100 px-2 py-0.5 text-xs text-zinc-600 dark:bg-zinc-900 dark:text-zinc-400">
+      <span className="rounded-full bg-zinc-100 px-2 py-1 text-xs text-zinc-600 dark:bg-zinc-900 dark:text-zinc-400">
         {children}
       </span>
     );
@@ -52,8 +98,8 @@ function TagPill({
       aria-pressed={active}
       className={
         active
-          ? "rounded-full bg-zinc-900 px-2 py-0.5 text-xs text-white dark:bg-zinc-50 dark:text-zinc-900"
-          : "rounded-full bg-zinc-100 px-2 py-0.5 text-xs text-zinc-600 hover:bg-zinc-200 dark:bg-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800"
+          ? "rounded-full bg-zinc-900 px-2 py-1 text-xs text-white dark:bg-zinc-50 dark:text-zinc-900"
+          : "rounded-full bg-zinc-100 px-2 py-1 text-xs text-zinc-600 hover:bg-zinc-200 dark:bg-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800"
       }
     >
       {children}
@@ -201,7 +247,7 @@ export function ProvenanceNote({ sourceType }: { sourceType: SourceType }) {
         ? "AI-assisted"
         : "AI-generated";
   return (
-    <p className="mt-3 text-xs text-zinc-400 dark:text-zinc-600">
+    <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
       {sourceLabel}
     </p>
   );

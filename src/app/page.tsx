@@ -52,7 +52,7 @@ const geoScopes = [
 export default function Home() {
   return (
     <div className="flex flex-1 flex-col bg-zinc-50 dark:bg-black">
-      <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-16 px-6 py-24 sm:px-10">
+      <div className="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-16 px-6 py-16 sm:px-10">
         <section className="flex flex-col gap-6">
           <h1 className="text-3xl font-semibold tracking-tight text-zinc-950 dark:text-zinc-50 sm:text-4xl">
             So you want to build a better economy.
@@ -108,7 +108,7 @@ export default function Home() {
             ))}
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

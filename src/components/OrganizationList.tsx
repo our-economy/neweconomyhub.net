@@ -4,9 +4,12 @@ import Link from "next/link";
 import {
   GeoFilterBar,
   ProvenanceNote,
+  ResultCount,
+  SkipToResults,
   TagList,
   TagMenu,
   geoLabel,
+  NewTabHint,
 } from "@/components/ContentMeta";
 import { useContentFilters } from "@/lib/useContentFilters";
 import type { Organization } from "@/lib/content-types";
@@ -22,25 +25,28 @@ export function OrganizationList({
   return (
     <div>
       <div className="mt-8 flex flex-col gap-3">
+        <SkipToResults />
         <GeoFilterBar value={geo} onChange={setGeo} />
         <TagMenu tags={allTags} activeTag={tag} onChange={setTag} />
         {(tag !== null || geo !== null) && (
           <button
             type="button"
             onClick={clear}
-            className="self-start text-xs text-zinc-500 underline hover:text-zinc-700 dark:text-zinc-400 dark:hover:text-zinc-200"
+            className="self-start py-1 text-xs text-zinc-500 underline hover:text-zinc-700 dark:text-zinc-400 dark:hover:text-zinc-200"
           >
             Clear filters
           </button>
         )}
       </div>
 
+      <ResultCount shown={filtered.length} total={organizations.length} noun={["organization", "organizations"]} />
+
       {filtered.length === 0 ? (
-        <p className="mt-10 text-sm text-zinc-500 dark:text-zinc-500">
+        <p className="mt-10 text-sm text-zinc-500 dark:text-zinc-400">
           No organizations match these filters.
         </p>
       ) : (
-        <ul className="mt-6 flex flex-col gap-4">
+        <ul className="mt-3 flex flex-col gap-4">
           {filtered.map((org) => (
             <li
               key={org.slug}
@@ -83,7 +89,7 @@ export function OrganizationList({
                       rel="noreferrer"
                       className="hover:underline"
                     >
-                      Visit site ↗
+                      Visit site<span className="sr-only"> of {org.name}</span> <span aria-hidden="true">↗</span><NewTabHint />
                     </a>
                   </>
                 )}
