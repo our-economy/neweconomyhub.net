@@ -210,7 +210,7 @@ export function PersonList({
       {toFollow.length > 0 && (
         <Section
           title={`Follow (${toFollow.length})`}
-          blurb="Where each person publishes. Each link was confirmed from their own site, a platform bio that matches them, or (for LinkedIn) a search result naming their organization. Notes flag accounts that have gone quiet."
+          blurb="Where each person publishes. Each link was confirmed from their own site, a platform bio that matches them, or (for LinkedIn) a search result naming their organization. Notes flag accounts that have gone quiet; X accounts weren't checked for recent activity."
         >
           {toFollow.map(card)}
         </Section>

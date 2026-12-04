@@ -7,8 +7,13 @@
     "community-wealth-building"
   ],
   "geoScope": "US",
-  "links": [],
+  "links": [
+    {
+      "platform": "X",
+      "url": "https://x.com/GarAlperovitz"
+    }
+  ],
   "note": "Not confirmed as living and active at the last check.",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

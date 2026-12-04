@@ -10,8 +10,13 @@
   "affiliations": [
     "Fund for Democratic Communities"
   ],
-  "links": [],
-  "note": "Not confirmed as living and active at the last check.",
-  "checkedAt": "2026-12-03",
+  "links": [
+    {
+      "platform": "X",
+      "url": "https://x.com/ed_whitfield"
+    }
+  ],
+  "note": "His X bio lists him as a Senior Fellow at Seed Commons; recent activity not checked.",
+  "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

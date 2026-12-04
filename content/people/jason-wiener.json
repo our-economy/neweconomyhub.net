@@ -8,14 +8,23 @@
   ],
   "geoScope": "US",
   "affiliations": [
-    "Jason Wiener p.c."
+    "CurrentShift Legal (formerly Jason Wiener p.c.)"
   ],
   "links": [
     {
       "platform": "LINKEDIN",
       "url": "https://www.linkedin.com/in/jrwiener/"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@currentshiftlegal",
+      "label": "CurrentShift Legal (his firm)"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/jasonwienerpc"
     }
   ],
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

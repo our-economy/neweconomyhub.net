@@ -19,9 +19,13 @@
       "platform": "SUBSTACK",
       "url": "https://adamtooze.substack.com",
       "label": "Chartbook"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/adam_tooze"
     }
   ],
   "note": "Bluesky quiet since 2026-02.",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

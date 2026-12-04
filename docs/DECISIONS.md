@@ -43,8 +43,13 @@ Their known gaps carry over:
 
 - Voices from the Global South are thin, especially people writing in
   Spanish, Portuguese or French. The searches were English-first.
-- X/Twitter and YouTube links came only from people's own sites. Nobody
-  was searched for directly on either platform.
+- X/Twitter and YouTube were searched directly on 2026-12-04: YouTube
+  through the YouTube Data API, X through web search limited to x.com.
+  An X profile was added only when its bio tied it to the person's
+  organization or role. X activity can't be checked that way, so an X
+  link means the account exists, not that it is active. YouTube channels
+  with no upload in about two years were left out. 25 people were not
+  yet searched on YouTube when the API quota ran out.
 - A few people with common names were left out rather than guessed at.
 
 ## 2026-11-27: The repo moves into the Our Economy GitHub org, as `neweconomyhub.net`

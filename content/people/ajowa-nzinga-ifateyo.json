@@ -21,8 +21,12 @@
       "platform": "WEBSITE",
       "url": "https://geo.coop/",
       "label": "GEO"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/awoja"
     }
   ],
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

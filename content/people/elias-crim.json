@@ -19,8 +19,13 @@
     {
       "platform": "LINKEDIN",
       "url": "https://www.linkedin.com/in/elias-crim-08251319a/"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@elias_crim"
     }
   ],
-  "checkedAt": "2026-12-03",
+  "note": "YouTube quiet since 2024-12.",
+  "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

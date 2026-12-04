@@ -16,9 +16,12 @@
       "platform": "WEBSITE",
       "url": "https://navdanya.org/",
       "label": "Navdanya"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/drvandanashiva"
     }
   ],
-  "note": "No active personal account found.",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

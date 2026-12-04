@@ -11,9 +11,13 @@
     {
       "platform": "BLUESKY",
       "url": "https://bsky.app/profile/euclidesmance.bsky.social"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@euclidesmance9560"
     }
   ],
   "note": "Bluesky is a probable match: the bio says only \"Filósofo\". Writes in Portuguese.",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

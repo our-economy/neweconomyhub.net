@@ -23,9 +23,13 @@
     {
       "platform": "WEBSITE",
       "url": "https://carolinewoolard.com/"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/carolinewoolard"
     }
   ],
   "note": "Has a Bluesky account but has barely posted.",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

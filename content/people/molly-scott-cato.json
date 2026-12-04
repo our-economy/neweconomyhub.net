@@ -24,8 +24,12 @@
     {
       "platform": "WEBSITE",
       "url": "https://greeneconomist.org/"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@mollyscottcato4279"
     }
   ],
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }
