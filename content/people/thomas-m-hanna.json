@@ -1,0 +1,28 @@
+{
+  "slug": "thomas-m-hanna",
+  "name": "Thomas M. Hanna",
+  "description": "Public ownership",
+  "tags": [
+    "public-ownership"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "The Democracy Collaborative"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/thomasmhanna.bsky.social"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/thomas-hanna-38930b19/"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/ThomasMHanna"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

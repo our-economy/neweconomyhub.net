@@ -1,0 +1,22 @@
+{
+  "slug": "ebony-joy",
+  "name": "Ebony Joy",
+  "description": "Host of a podcast on co-ops and the solidarity economy",
+  "tags": [
+    "media",
+    "solidarity-economy",
+    "cooperative-business"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Cooperative Journal (podcast)"
+  ],
+  "links": [
+    {
+      "platform": "PODCAST",
+      "url": "https://podcasts.apple.com/us/podcast/cooperative-journal/id1551296206"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "kohei-saito",
+  "name": "Kohei Saito",
+  "description": "Degrowth communism",
+  "tags": [
+    "post-growth"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "JP",
+  "affiliations": [
+    "University of Tokyo"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/koheisaito.bsky.social"
+    },
+    {
+      "platform": "X",
+      "url": "https://twitter.com/datura8925"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

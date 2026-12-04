@@ -1,0 +1,29 @@
+{
+  "slug": "joe-guinan",
+  "name": "Joe Guinan",
+  "description": "Systemic alternatives, community wealth building",
+  "tags": [
+    "community-wealth-building",
+    "public-ownership"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "The Democracy Collaborative (president)"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/joecguinan.bsky.social"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/joe-guinan-b08b3054/"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/joecguinan"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

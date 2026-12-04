@@ -1,0 +1,30 @@
+{
+  "slug": "steve-dubb",
+  "name": "Steve Dubb",
+  "description": "Economic justice reporting",
+  "tags": [
+    "media",
+    "community-wealth-building"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Nonprofit Quarterly"
+  ],
+  "links": [
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/steve-dubb-2060272/"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://nonprofitquarterly.org/author/sdubb",
+      "label": "NPQ articles"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/Steve_NPQ"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

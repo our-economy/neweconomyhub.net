@@ -1,0 +1,35 @@
+{
+  "slug": "molly-scott-cato",
+  "name": "Molly Scott Cato",
+  "description": "Green economics (UK)",
+  "tags": [
+    "economics",
+    "climate"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "affiliations": [
+    "University of Roehampton",
+    "former Green MEP"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/greenpartymolly.bsky.social"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/molly-scott-cato-51046748/"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://greeneconomist.org/"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@mollyscottcato4279"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

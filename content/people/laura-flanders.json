@@ -1,0 +1,37 @@
+{
+  "slug": "laura-flanders",
+  "name": "Laura Flanders",
+  "description": "Long-running show on people building alternative economies",
+  "tags": [
+    "media"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Laura Flanders & Friends"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/gritlaura.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://lauraflanders.substack.com"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/lauraflanders/"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/channel/UCFLRxVeYcB1H7DbuYZQG-lg"
+    },
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/lauraflanders.org",
+      "label": "Show on Bluesky"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

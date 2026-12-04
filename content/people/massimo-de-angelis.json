@@ -1,0 +1,21 @@
+{
+  "slug": "massimo-de-angelis",
+  "name": "Massimo De Angelis",
+  "description": "The commons",
+  "tags": [
+    "commons"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "links": [
+    {
+      "platform": "SUBSTACK",
+      "url": "https://aworldincommon.substack.com"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/mda_commoning"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

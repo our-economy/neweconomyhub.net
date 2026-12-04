@@ -1,0 +1,29 @@
+{
+  "slug": "martin-oneill",
+  "name": "Martin O'Neill",
+  "description": "Community wealth building, political philosophy",
+  "tags": [
+    "community-wealth-building"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "affiliations": [
+    "University of York"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/martinoneill.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://martinoneillyork.substack.com"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/martin_oneill"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

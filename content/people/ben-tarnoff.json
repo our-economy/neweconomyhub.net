@@ -1,0 +1,31 @@
+{
+  "slug": "ben-tarnoff",
+  "name": "Ben Tarnoff",
+  "description": "Public and democratic ownership of the internet (Internet for the People)",
+  "tags": [
+    "digital-commons",
+    "public-ownership"
+  ],
+  "geoScope": "US",
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/bentarnoff.com"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://bentarnoff.substack.com",
+      "label": "Metal Machine Music"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://www.bentarnoff.com/"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/bentarnoff"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

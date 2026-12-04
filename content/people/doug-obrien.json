@@ -1,0 +1,27 @@
+{
+  "slug": "doug-obrien",
+  "name": "Doug O'Brien",
+  "description": "US and global co-op sector",
+  "tags": [
+    "cooperative-business"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "organizationSlugs": [
+    "international-cooperative-alliance"
+  ],
+  "affiliations": [
+    "International Cooperative Alliance (formerly NCBA CLUSA)"
+  ],
+  "links": [
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/dougjobrien/"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/dobrien_coop"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

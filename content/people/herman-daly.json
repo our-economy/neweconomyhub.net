@@ -1,0 +1,20 @@
+{
+  "slug": "herman-daly",
+  "name": "Herman Daly",
+  "description": "Steady-state economics",
+  "tags": [
+    "post-growth",
+    "economics"
+  ],
+  "geoScope": "US",
+  "links": [
+    {
+      "platform": "WEBSITE",
+      "url": "https://steadystate.org/",
+      "label": "Center for the Advancement of the Steady State Economy"
+    }
+  ],
+  "deceased": true,
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

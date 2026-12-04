@@ -1,0 +1,29 @@
+{
+  "slug": "emily-kawano",
+  "name": "Emily Kawano",
+  "description": "Solidarity economy theory and practice",
+  "tags": [
+    "solidarity-economy",
+    "economics"
+  ],
+  "geoScope": "US",
+  "organizationSlugs": [
+    "us-solidarity-economy-network"
+  ],
+  "affiliations": [
+    "Wellspring Cooperative"
+  ],
+  "links": [
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/emily-kawano-5863516/"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://nonprofitquarterly.org/author/emily-kawano",
+      "label": "NPQ articles"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "nati-linares",
+  "name": "nati linares",
+  "description": "Arts and culture in the solidarity economy",
+  "tags": [
+    "arts",
+    "solidarity-economy"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "art.coop"
+  ],
+  "links": [
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/nlinares/"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://art.coop/",
+      "label": "art.coop"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

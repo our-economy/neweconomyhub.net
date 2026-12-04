@@ -36,6 +36,23 @@ const OUTCOME_LINK_KINDS = ["RECORDING", "RECAP", "PHOTOS", "NEWS", "OTHER"];
 // Recaps and recordings typically surface weeks after an event, not days, so
 // checking sooner mostly finds nothing. Past this, an unchecked event is a gap.
 const OUTCOME_DUE_DAYS = 30;
+const PERSON_LINK_PLATFORMS = [
+  "BLUESKY", "SUBSTACK", "NEWSLETTER", "LINKEDIN", "X", "MASTODON", "YOUTUBE", "INSTAGRAM", "PODCAST", "WEBSITE",
+];
+// Platforms whose links can only live on known hosts. A link filed under the
+// wrong platform renders with the wrong label, and a reader following
+// someone "on Bluesky" lands somewhere else — so check the host, not just
+// that it's a URL. NEWSLETTER, MASTODON, PODCAST and WEBSITE can be anywhere.
+const PERSON_LINK_HOSTS = {
+  BLUESKY: ["bsky.app"],
+  SUBSTACK: ["substack.com"],
+  LINKEDIN: ["linkedin.com"],
+  X: ["x.com", "twitter.com"],
+  YOUTUBE: ["youtube.com"],
+  INSTAGRAM: ["instagram.com"],
+};
+// People's channels go quiet or move; past this, a link check is due.
+const PERSON_LINKS_STALE_DAYS = 365;
 
 const errors = [];
 const warnings = [];
@@ -402,6 +419,49 @@ function checkTagDrift(allTags) {
   }
 }
 
+/** `Person` (see content-types.ts) beyond the fields checkCommon covers. */
+function checkPerson(file, person, orgSlugs) {
+  if (!isNonEmptyString(person.name)) error(file, "missing `name`");
+  checkOrganizationRefs(file, person, orgSlugs);
+  if (person.affiliations !== undefined && !isStringArray(person.affiliations)) {
+    error(file, "`affiliations` must be an array of non-empty strings");
+  }
+  if (person.note !== undefined && !isNonEmptyString(person.note)) error(file, "`note` must be a non-empty string");
+  if (person.deceased !== undefined && typeof person.deceased !== "boolean") error(file, "`deceased` must be a boolean");
+
+  if (!isIsoDate(person.checkedAt)) {
+    error(file, "`checkedAt` must be a YYYY-MM-DD date — when the links were last checked");
+  } else {
+    const ageDays = (Date.now() - Date.parse(person.checkedAt)) / 86_400_000;
+    if (ageDays < -1) error(file, `\`checkedAt\` ${person.checkedAt} is in the future`);
+    else if (ageDays > PERSON_LINKS_STALE_DAYS) {
+      warn(file, `links last checked ${person.checkedAt}, over ${PERSON_LINKS_STALE_DAYS} days ago — channels go quiet or move; re-check them`);
+    }
+  }
+
+  if (!Array.isArray(person.links)) {
+    error(file, "`links` must be an array — use [] when no channel could be confirmed, so that result is recorded");
+    return;
+  }
+  const seen = new Set();
+  person.links.forEach((link, i) => {
+    const at = `links[${i}]`;
+    if (!isPlainObject(link)) return error(file, `${at} must be an object`);
+    if (!PERSON_LINK_PLATFORMS.includes(link.platform)) {
+      error(file, `${at}.platform must be one of ${PERSON_LINK_PLATFORMS.join(", ")} (got ${JSON.stringify(link.platform)})`);
+    }
+    if (!isHttpUrl(link.url)) return error(file, `${at}.url is not a valid http(s) URL: ${JSON.stringify(link.url)}`);
+    const hosts = PERSON_LINK_HOSTS[link.platform];
+    const host = new URL(link.url).hostname.replace(/^www\./, "");
+    if (hosts && !hosts.some((h) => host === h || host.endsWith(`.${h}`))) {
+      error(file, `${at} is filed as ${link.platform} but points at ${host} — expected ${hosts.join(" or ")}`);
+    }
+    if (link.label !== undefined && !isNonEmptyString(link.label)) error(file, `${at}.label must be a non-empty string`);
+    if (seen.has(link.url)) error(file, `${at} duplicates an earlier link (${link.url})`);
+    seen.add(link.url);
+  });
+}
+
 /** DATA_MODEL.md asks for this to reject the build once a pipeline exists. */
 function checkPodcast() {
   const episodes = loadDir("podcast");
@@ -423,6 +483,7 @@ function main() {
   const organizations = loadDir("organizations");
   const events = loadDir("events");
   const forums = loadDir("forums");
+  const people = loadDir("people");
 
   const orgSlugs = new Set(organizations.map((o) => o.data.slug).filter(isNonEmptyString));
 
@@ -467,6 +528,12 @@ function main() {
     checkOrganizationRefs(file, data, orgSlugs);
   }
 
+  const personSeen = new Map();
+  for (const { file, expectedSlug, data } of people) {
+    checkCommon(file, data, expectedSlug, personSeen);
+    checkPerson(file, data, orgSlugs);
+  }
+
   for (const { file, data } of organizations) {
     checkResearch(file, data, {
       events: events.filter((e) => e.data.organizationSlugs?.includes(data.slug)).map((e) => e.data.slug),
@@ -474,10 +541,10 @@ function main() {
     });
   }
 
-  checkTagDrift([...organizations, ...events, ...forums].flatMap(({ data }) => (isStringArray(data.tags) ? data.tags : [])));
+  checkTagDrift([...organizations, ...events, ...forums, ...people].flatMap(({ data }) => (isStringArray(data.tags) ? data.tags : [])));
   checkPodcast();
 
-  const counts = `${organizations.length} organizations, ${events.length} events, ${forums.length} forums`;
+  const counts = `${organizations.length} organizations, ${events.length} events, ${forums.length} forums, ${people.length} people`;
   const researched = organizations.filter((o) => o.data.research !== undefined).length;
 
   for (const w of warnings) console.warn(`  warning  ${w}`);

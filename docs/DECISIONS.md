@@ -4,6 +4,54 @@ Short log of architectural calls and the reasoning behind them, so later
 readers (human or agent) don't relitigate settled questions without the
 context that settled them. Newest first.
 
+## 2026-12-04: People are a content type; their tags are topics, organizations are relations
+
+**Decision**: `content/people/` holds one record per person worth following
+or reading (`Person` in `src/lib/content-types.ts`), shown at `/people`.
+The record exists for its `links`: each platform where the person
+publishes (Bluesky, Substack, LinkedIn, X, Mastodon, YouTube, a
+newsletter, a website). Tags are topics the person is active in or known
+for, drawn from the same vocabulary as organizations, events and forums.
+They are never organization names. Membership goes in
+`organizationSlugs`, which resolves to `content/organizations/` exactly as
+it does on events and forums. Affiliations with no organization record
+are plain text in `affiliations`.
+
+**Why**: The list started as `docs/PEOPLE_TO_FOLLOW.md`, compiled to answer
+"whom should I follow, and where?". As a doc it couldn't be filtered, and
+nothing checked its links. Organization-name tags would have duplicated
+data the site already models: they'd drift from the org records, and an
+org page couldn't list its people. A relation can do both.
+
+Three outcomes are kept apart on purpose, as with the `research` block:
+
+- **Has channels.** `links` is non-empty.
+- **Checked, none found.** `links` is `[]`. That is a recorded result, not
+  missing data.
+- **Still worth reading.** `deceased: true` marks people who have died but
+  are still widely read. They are listed separately, with nothing to
+  follow.
+
+`checkedAt` dates the link check, because accounts go quiet and move. The
+validator warns once a check is a year old.
+
+There is no ranking and no "influence" score. The list is unranked by
+design: it's a reading list, not a who's who.
+
+The first 127 records were converted from that doc, which is now removed.
+Their known gaps carry over:
+
+- Voices from the Global South are thin, especially people writing in
+  Spanish, Portuguese or French. The searches were English-first.
+- X/Twitter and YouTube were searched directly on 2026-12-04: YouTube
+  through the YouTube Data API, X through web search limited to x.com.
+  An X profile was added only when its bio tied it to the person's
+  organization or role. X activity can't be checked that way, so an X
+  link means the account exists, not that it is active. YouTube channels
+  with no upload in about two years were left out. 25 people were not
+  yet searched on YouTube when the API quota ran out.
+- A few people with common names were left out rather than guessed at.
+
 ## 2026-11-27: The repo moves into the Our Economy GitHub org, as `neweconomyhub.net`
 
 **Decision**: The repo was transferred from `pinodeca/new-economy-hub` to

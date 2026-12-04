@@ -209,6 +209,60 @@ export interface Forum extends Provenance, Geography {
   organizationSlugs?: string[];
 }
 
+export type PersonLinkPlatform =
+  | "BLUESKY"
+  | "SUBSTACK"
+  | "NEWSLETTER"
+  | "LINKEDIN"
+  | "X"
+  | "MASTODON"
+  | "YOUTUBE"
+  | "INSTAGRAM"
+  | "PODCAST"
+  | "WEBSITE";
+
+/** One place to follow or read a person. */
+export interface PersonLink {
+  platform: PersonLinkPlatform;
+  url: string;
+  /**
+   * Shown alongside the platform when the platform alone isn't enough: a
+   * newsletter's name ("Chartbook"), or that the channel belongs to their
+   * organization rather than to them ("Seed Commons on X").
+   */
+  label?: string;
+}
+
+/**
+ * Someone worth following or reading (see docs/DECISIONS.md). The point of
+ * the record is `links`: where they publish. Tags are topics they're known
+ * for, from the same vocabulary as every other record, so a tag filter
+ * works across types — never organization names; organizations are
+ * relations, in `organizationSlugs`.
+ */
+export interface Person extends Provenance, Geography {
+  slug: string;
+  name: string;
+  /** Why they're worth following: what they write or talk about. */
+  description: string;
+  tags: string[];
+  /** Organizations in content/organizations/ they're currently part of. */
+  organizationSlugs?: string[];
+  /** Other current affiliations, as plain text, for orgs with no record here. */
+  affiliations?: string[];
+  /**
+   * Empty is a real result — channels were looked for and none could be
+   * confirmed — not a gap. `checkedAt` says when.
+   */
+  links: PersonLink[];
+  /** Caveats a follower should know: a dormant account, a probable match. */
+  note?: string;
+  /** Still widely read; nothing to follow. Listed separately. */
+  deceased?: boolean;
+  /** ISO date the links (and their activity) were last checked. */
+  checkedAt: string;
+}
+
 export interface BlogPost {
   slug: string;
   title: string;

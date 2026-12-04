@@ -1,0 +1,35 @@
+{
+  "slug": "richard-d-wolff",
+  "name": "Richard D. Wolff",
+  "description": "Workplace democracy; weekly Economic Update",
+  "tags": [
+    "worker-cooperatives",
+    "economics",
+    "media"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Democracy at Work"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/profwolff.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://democracyatwork.substack.com",
+      "label": "Democracy at Work"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@richarddwolff"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/profwolff"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

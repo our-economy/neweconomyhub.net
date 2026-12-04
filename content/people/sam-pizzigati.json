@@ -1,0 +1,27 @@
+{
+  "slug": "sam-pizzigati",
+  "name": "Sam Pizzigati",
+  "description": "Inequality and labor journalism",
+  "tags": [
+    "inequality",
+    "labor",
+    "media"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Inequality.org",
+    "Institute for Policy Studies"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/sgp.bsky.social"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/sampizzigati/"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

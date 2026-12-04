@@ -1,0 +1,30 @@
+{
+  "slug": "astra-taylor",
+  "name": "Astra Taylor",
+  "description": "Debt resistance, democracy; co-founder of the Debt Collective",
+  "tags": [
+    "money-and-finance",
+    "movement-building"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Debt Collective"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/astra.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://astrataylor.substack.com",
+      "label": "The Bemusement Tapes"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/astradisastra"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

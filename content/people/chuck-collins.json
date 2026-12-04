@@ -1,0 +1,39 @@
+{
+  "slug": "chuck-collins",
+  "name": "Chuck Collins",
+  "description": "Wealth inequality, the rich and the commons",
+  "tags": [
+    "inequality",
+    "commons"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Institute for Policy Studies",
+    "Inequality.org"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/chuck77.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://chuckcollinswrites.substack.com"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/chuck-collins-4471074/"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://inequality.org/",
+      "label": "Inequality.org"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/Chuck99to1"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "kali-akuno",
+  "name": "Kali Akuno",
+  "description": "Cooperation Jackson; eco-socialist organizing",
+  "tags": [
+    "solidarity-economy",
+    "racial-economic-justice",
+    "movement-building"
+  ],
+  "geoScope": "US",
+  "organizationSlugs": [
+    "cooperation-jackson"
+  ],
+  "links": [
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@jacksonrising",
+      "label": "Cooperation Jackson YouTube"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://cooperationjackson.org/",
+      "label": "Cooperation Jackson"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@kaliakuno"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/Kali_Akuno"
+    }
+  ],
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

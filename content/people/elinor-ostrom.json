@@ -1,0 +1,24 @@
+{
+  "slug": "elinor-ostrom",
+  "name": "Elinor Ostrom",
+  "description": "Nobel-winning work on how communities govern shared resources; Governing the Commons",
+  "tags": [
+    "commons",
+    "governance",
+    "economics"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "Ostrom Workshop, Indiana University"
+  ],
+  "links": [
+    {
+      "platform": "WEBSITE",
+      "url": "https://ostromworkshop.indiana.edu/",
+      "label": "Ostrom Workshop"
+    }
+  ],
+  "deceased": true,
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

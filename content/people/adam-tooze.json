@@ -1,0 +1,31 @@
+{
+  "slug": "adam-tooze",
+  "name": "Adam Tooze",
+  "description": "Political economy and economic history; the most widely read economics newsletter in this orbit",
+  "tags": [
+    "economics",
+    "history"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "affiliations": [
+    "Columbia University"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/adamtooze.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://adamtooze.substack.com",
+      "label": "Chartbook"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/adam_tooze"
+    }
+  ],
+  "note": "Bluesky quiet since 2026-02.",
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

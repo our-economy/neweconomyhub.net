@@ -1,0 +1,36 @@
+{
+  "slug": "mathew-lawrence",
+  "name": "Mathew Lawrence",
+  "description": "Democratic ownership",
+  "tags": [
+    "public-ownership",
+    "worker-ownership"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "affiliations": [
+    "Common Wealth (UK)"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/mathewlawrence.bsky.social"
+    },
+    {
+      "platform": "SUBSTACK",
+      "url": "https://cmmonwealth.substack.com",
+      "label": "Common Wealth (org)"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://uk.linkedin.com/in/mathew-lawrence-0391b134"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/DantonsHead"
+    }
+  ],
+  "note": "Personal Bluesky quiet since 2026-03.",
+  "checkedAt": "2026-12-04",
+  "sourceType": "AI_GENERATED"
+}

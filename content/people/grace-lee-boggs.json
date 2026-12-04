@@ -1,0 +1,23 @@
+{
+  "slug": "grace-lee-boggs",
+  "name": "Grace Lee Boggs",
+  "description": "Detroit organizing and The Next American Revolution",
+  "tags": [
+    "movement-building",
+    "racial-economic-justice"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "The Boggs Center"
+  ],
+  "links": [
+    {
+      "platform": "WEBSITE",
+      "url": "https://boggscenter.org/",
+      "label": "The Boggs Center"
+    }
+  ],
+  "deceased": true,
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}

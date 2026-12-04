@@ -1,0 +1,37 @@
+{
+  "slug": "raj-patel",
+  "name": "Raj Patel",
+  "description": "Food systems, The Value of Nothing",
+  "tags": [
+    "food-sovereignty",
+    "economics"
+  ],
+  "geoScope": "US",
+  "affiliations": [
+    "University of Texas at Austin"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/rajpatel.org"
+    },
+    {
+      "platform": "NEWSLETTER",
+      "url": "https://newsletter.rajpatel.org"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/in/raj-patel-37876a5/"
+    },
+    {
+      "platform": "X",
+      "url": "https://twitter.com/_rajpatel"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://rajpatel.org/"
+    }
+  ],
+  "checkedAt": "2026-12-03",
+  "sourceType": "AI_GENERATED"
+}
