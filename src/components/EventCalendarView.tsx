@@ -27,8 +27,14 @@ const WEEKDAY_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const WEEKDAY_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const MAX_CHIPS = 3;
 const DAY_MS = 86_400_000;
-/** Tailwind's `sm` breakpoint: below it, the calendar opens on the week view. */
-const PHONE_QUERY = "(max-width: 639px)";
+/**
+ * Below Tailwind's `md` breakpoint the calendar opens on the week view: the
+ * month grid's cells are too narrow there to show event titles. That covers
+ * phones, and also a laptop browser zoomed to 200% (1280px wide shows as
+ * 640). The page's column is `max-w-3xl` (768px), so the grid gets no wider
+ * above this anyway.
+ */
+const NARROW_QUERY = "(max-width: 767px)";
 
 type Mode = "month" | "week";
 
@@ -147,7 +153,7 @@ export function EventCalendarView({
 }) {
   // Safe to read window here: this component only ever renders in the
   // browser (see the note at the top of the file).
-  const [mode, setMode] = useState<Mode>(() => (window.matchMedia(PHONE_QUERY).matches ? "week" : "month"));
+  const [mode, setMode] = useState<Mode>(() => (window.matchMedia(NARROW_QUERY).matches ? "week" : "month"));
   const [monthIndex, setMonthIndex] = useState(0);
   const [weekIndex, setWeekIndex] = useState(0);
   const [selectedDay, setSelectedDay] = useState<string | null>(null);
@@ -259,7 +265,7 @@ export function EventCalendarView({
         </div>
 
         {!monthHasEvents && (
-          <p className="mt-4 text-sm text-zinc-500 dark:text-zinc-500">
+          <p className="mt-4 text-sm text-zinc-500 dark:text-zinc-400">
             {events.length === 0 ? "No events match these filters." : "Nothing listed this month."}
           </p>
         )}
@@ -268,7 +274,7 @@ export function EventCalendarView({
           <section className="mt-4 rounded-lg border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-950">
             <h3 className="text-sm font-semibold text-zinc-950 dark:text-zinc-50">{longDate(selectedDay)}</h3>
             {selectedEntries.length === 0 ? (
-              <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-500">Nothing on this day.</p>
+              <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">Nothing on this day.</p>
             ) : (
               <ul className="mt-2 flex flex-col gap-1">
                 {selectedEntries.map((entry) => (
@@ -291,12 +297,12 @@ export function EventCalendarView({
       )}
 
       {mode === "week" && !weekHasEvents && (
-        <p className="mt-4 text-sm text-zinc-500 dark:text-zinc-500">
+        <p className="mt-4 text-sm text-zinc-500 dark:text-zinc-400">
           {events.length === 0 ? "No events match these filters." : "Nothing listed this week."}
         </p>
       )}
 
-      <p className="mt-4 text-xs text-zinc-500 dark:text-zinc-500">
+      <p className="mt-4 text-xs text-zinc-500 dark:text-zinc-400">
         Times are in your timezone ({zoneName(timeZone)}). Recurring events whose
         dates vary show only their next confirmed date.
       </p>
@@ -316,8 +322,8 @@ function ModeToggle({ mode, onChange }: { mode: Mode; onChange: (mode: Mode) => 
       aria-pressed={mode === value}
       className={
         mode === value
-          ? "rounded px-2 py-0.5 text-xs font-medium text-zinc-950 bg-white shadow-sm dark:bg-zinc-800 dark:text-zinc-50"
-          : "rounded px-2 py-0.5 text-xs text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-50"
+          ? "rounded px-2 py-1 text-xs font-medium text-zinc-950 bg-white shadow-sm dark:bg-zinc-800 dark:text-zinc-50"
+          : "rounded px-2 py-1 text-xs text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-50"
       }
     >
       {label}
@@ -332,8 +338,9 @@ function ModeToggle({ mode, onChange }: { mode: Mode; onChange: (mode: Mode) => 
 }
 
 /**
- * Seven days with every event's time and full title. Stacked on phones, so
- * nothing truncates; side by side as columns from `sm` up, titles wrapping.
+ * Seven days with every event's time and full title. Stacked below `md`
+ * (phones, and laptops zoomed to 200%), so nothing truncates or breaks
+ * mid-word; side by side as columns from `md` up, titles wrapping.
  */
 function WeekAgenda({
   days,
@@ -349,15 +356,15 @@ function WeekAgenda({
   onOpenEvent: (slug: string) => void;
 }) {
   return (
-    <ol className="mt-4 flex flex-col overflow-hidden rounded-lg border border-zinc-200 bg-zinc-200 sm:grid sm:grid-cols-7 dark:border-zinc-800 dark:bg-zinc-800" style={{ gap: "1px" }}>
+    <ol className="mt-4 flex flex-col overflow-hidden rounded-lg border border-zinc-200 bg-zinc-200 md:grid md:grid-cols-7 dark:border-zinc-800 dark:bg-zinc-800" style={{ gap: "1px" }}>
       {days.map((date) => {
         const { day, weekday } = parseDay(date);
         const entries = byDay.get(date) ?? [];
         const isToday = date === today;
         const isPast = date < today;
         return (
-          <li key={date} className="flex min-w-0 flex-col bg-white p-2 sm:min-h-40 dark:bg-zinc-950" aria-label={longDate(date)}>
-            <div className={`flex items-baseline gap-1.5 text-xs ${isPast ? "text-zinc-300 dark:text-zinc-700" : "text-zinc-500 dark:text-zinc-400"}`}>
+          <li key={date} className="flex min-w-0 flex-col bg-white p-2 md:min-h-40 dark:bg-zinc-950" aria-label={longDate(date)}>
+            <div className={`flex items-baseline gap-1.5 text-xs ${isPast ? "text-zinc-500 dark:text-zinc-400" : "text-zinc-700 dark:text-zinc-200"}`}>
               <span className="font-medium">{WEEKDAY_SHORT[weekday]}</span>
               <span
                 className={
@@ -368,10 +375,10 @@ function WeekAgenda({
               >
                 {day}
               </span>
-              {isToday && <span className="sm:hidden">Today</span>}
+              {isToday && <span className="md:hidden">Today</span>}
             </div>
             {entries.length === 0 ? (
-              <p className="mt-1 text-xs text-zinc-400 dark:text-zinc-600">{isPast ? "" : "Nothing listed"}</p>
+              <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-400">{isPast ? "" : "Nothing listed"}</p>
             ) : (
               <ul className="mt-1 flex flex-col gap-1">
                 {entries.map((entry) => (
@@ -379,9 +386,9 @@ function WeekAgenda({
                     <button
                       type="button"
                       onClick={() => onOpenEvent(entry.slug)}
-                      className="w-full rounded px-1.5 py-1 text-left text-sm leading-snug hover:bg-zinc-100 sm:bg-zinc-100 sm:text-xs sm:hover:bg-zinc-200 dark:hover:bg-zinc-900 sm:dark:bg-zinc-800 sm:dark:hover:bg-zinc-700"
+                      className="w-full rounded px-1.5 py-1 text-left text-sm leading-snug hover:bg-zinc-100 md:bg-zinc-100 md:text-xs md:hover:bg-zinc-200 dark:hover:bg-zinc-900 md:dark:bg-zinc-800 md:dark:hover:bg-zinc-700"
                     >
-                      <span className="block text-xs text-zinc-500 dark:text-zinc-400">{entry.rangeLabel ?? "All day"}</span>
+                      <span className="block text-xs text-zinc-600 dark:text-zinc-400">{entry.rangeLabel ?? "All day"}</span>
                       <span className="text-zinc-900 hyphens-auto [overflow-wrap:break-word] dark:text-zinc-100">{bySlug.get(entry.slug)?.title}</span>
                     </button>
                   </li>
@@ -454,8 +461,8 @@ function DayCell({
         onClick={onSelectDay}
         aria-label={label}
         aria-pressed={isSelected}
-        className={`flex items-center gap-1 self-stretch rounded px-1 text-left text-xs hover:bg-zinc-100 dark:hover:bg-zinc-900 ${
-          isPast ? "text-zinc-300 dark:text-zinc-700" : "text-zinc-600 dark:text-zinc-400"
+        className={`flex min-h-6 items-center gap-1 self-stretch rounded px-1 text-left text-xs hover:bg-zinc-100 dark:hover:bg-zinc-900 ${
+          isPast ? "text-zinc-500 dark:text-zinc-400" : "text-zinc-800 dark:text-zinc-100"
         }`}
       >
         <span
@@ -482,10 +489,10 @@ function DayCell({
               type="button"
               onClick={() => onOpenEvent(entry.slug)}
               title={bySlug.get(entry.slug)?.title}
-              className="block w-full truncate rounded bg-zinc-100 px-1.5 py-0.5 text-left text-xs text-zinc-800 hover:bg-zinc-200 dark:bg-zinc-800 dark:text-zinc-200 dark:hover:bg-zinc-700"
+              className="block w-full truncate rounded bg-zinc-100 px-1.5 py-1 text-left text-xs text-zinc-800 hover:bg-zinc-200 dark:bg-zinc-800 dark:text-zinc-200 dark:hover:bg-zinc-700"
             >
               {entry.startLabel && (
-                <span className="text-zinc-500 dark:text-zinc-400">{entry.startLabel} </span>
+                <span className="text-zinc-600 dark:text-zinc-400">{entry.startLabel} </span>
               )}
               {bySlug.get(entry.slug)?.title}
             </button>
@@ -496,7 +503,7 @@ function DayCell({
             <button
               type="button"
               onClick={onSelectDay}
-              className="px-1.5 text-left text-xs text-zinc-500 hover:underline dark:text-zinc-400"
+              className="px-1.5 py-1 text-left text-xs text-zinc-600 hover:underline dark:text-zinc-400"
             >
               +{hidden} more
             </button>

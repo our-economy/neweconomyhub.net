@@ -50,6 +50,13 @@ not a finished one.
   currently — Azure HorizonDB is a deferred goal, not the current
   architecture; don't reintroduce it without re-reading
   `docs/DECISIONS.md`.
+- **Keep it accessible (WCAG 2.2 AA).** Every page renders inside the
+  layout's `SiteHeader` and single `<main id="main">`, and sets a
+  `metadata.title` (the layout's template adds " · New Economy Hub").
+  A `target="_blank"` link ends with `<NewTabHint />`. Grey text stays at
+  `text-zinc-500` or darker in light mode and `dark:text-zinc-400` or
+  lighter in dark mode: anything fainter fails contrast. A filterable
+  list keeps `SkipToResults` and `ResultCount` (`ContentMeta.tsx`).
 - **This repo is meant to be agent-operated**, not just agent-assisted.
   When adding automation (CI, deploy scripts, monitoring), favor designs
   where an agent can safely propose a change and a human approves it —
