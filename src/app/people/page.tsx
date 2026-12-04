@@ -1,7 +1,8 @@
+import type { Metadata } from "next";
 import { PersonList } from "@/components/PersonList";
 import { getOrganizationsBySlug, getPeople } from "@/lib/content";
 
-export const metadata = { title: "People to follow · New Economy Hub" };
+export const metadata: Metadata = { title: "People to follow" };
 
 export default function PeoplePage() {
   const people = getPeople();
@@ -11,7 +12,7 @@ export default function PeoplePage() {
   const oldestCheck = people.map((p) => p.checkedAt).sort()[0];
 
   return (
-    <div className="mx-auto w-full max-w-3xl flex-1 px-6 py-24 sm:px-10">
+    <div className="mx-auto w-full max-w-3xl flex-1 px-6 py-12 sm:px-10 sm:py-16">
       <h1 className="text-2xl font-semibold text-zinc-950 dark:text-zinc-50">
         People to follow
       </h1>
@@ -27,7 +28,7 @@ export default function PeoplePage() {
       )}
 
       {people.length === 0 ? (
-        <p className="mt-10 text-sm text-zinc-500 dark:text-zinc-500">
+        <p className="mt-10 text-sm text-zinc-500 dark:text-zinc-400">
           No people yet.
         </p>
       ) : (

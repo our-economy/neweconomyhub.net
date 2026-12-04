@@ -3,8 +3,11 @@
 import { useState } from "react";
 import {
   GeoFilterBar,
+  NewTabHint,
   OrganizationLinks,
   ProvenanceNote,
+  ResultCount,
+  SkipToResults,
   TagList,
   TagMenu,
   geoLabel,
@@ -42,7 +45,7 @@ const FOLLOW_PLATFORMS: PersonLinkPlatform[] = [
   "YOUTUBE",
 ];
 
-function LinkPill({ link }: { link: PersonLink }) {
+function LinkPill({ link, name }: { link: PersonLink; name: string }) {
   return (
     <a
       href={link.url}
@@ -50,11 +53,13 @@ function LinkPill({ link }: { link: PersonLink }) {
       rel="noreferrer"
       className="rounded-md border border-zinc-300 px-2 py-0.5 text-sm text-zinc-700 hover:border-zinc-500 hover:text-zinc-950 dark:border-zinc-700 dark:text-zinc-300 dark:hover:border-zinc-500 dark:hover:text-zinc-50"
     >
+      <span className="sr-only">{name} on </span>
       {platformName[link.platform]}
       {link.label && (
         <span className="text-zinc-500 dark:text-zinc-400"> · {link.label}</span>
       )}
-      <span aria-hidden> ↗</span>
+      <span aria-hidden="true"> ↗</span>
+      <NewTabHint />
     </a>
   );
 }
@@ -102,7 +107,7 @@ function PersonCard({
       {person.links.length > 0 && (
         <div className="mt-3 flex flex-wrap gap-2">
           {person.links.map((link) => (
-            <LinkPill key={link.url} link={link} />
+            <LinkPill key={link.url} link={link} name={person.name} />
           ))}
         </div>
       )}
@@ -168,6 +173,7 @@ export function PersonList({
   return (
     <div>
       <div className="mt-8 flex flex-col gap-3">
+        <SkipToResults />
         <GeoFilterBar value={geo} onChange={setGeo} />
         <div className="flex flex-wrap items-center gap-2">
           <span className="text-sm text-zinc-500 dark:text-zinc-400">On:</span>
@@ -195,15 +201,21 @@ export function PersonList({
               clear();
               setPlatform(null);
             }}
-            className="self-start text-xs text-zinc-500 underline hover:text-zinc-700 dark:text-zinc-400 dark:hover:text-zinc-200"
+            className="self-start py-1 text-xs text-zinc-500 underline hover:text-zinc-700 dark:text-zinc-400 dark:hover:text-zinc-200"
           >
             Clear filters
           </button>
         )}
       </div>
 
+      <ResultCount
+        shown={shown.length}
+        total={people.length}
+        noun={["person", "people"]}
+      />
+
       {shown.length === 0 && (
-        <p className="mt-10 text-sm text-zinc-500 dark:text-zinc-500">
+        <p className="mt-10 text-sm text-zinc-500 dark:text-zinc-400">
           No people match these filters.
         </p>
       )}
