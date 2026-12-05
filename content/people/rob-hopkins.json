@@ -28,9 +28,13 @@
     {
       "platform": "X",
       "url": "https://x.com/robintransition"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@robhopkins3154"
     }
   ],
   "note": "Substack quiet since 2026-03.",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "sourceType": "AI_GENERATED"
 }
