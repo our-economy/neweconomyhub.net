@@ -48,8 +48,8 @@ Their known gaps carry over:
   An X profile was added only when its bio tied it to the person's
   organization or role. X activity can't be checked that way, so an X
   link means the account exists, not that it is active. YouTube channels
-  with no upload in about two years were left out. 25 people were not
-  yet searched on YouTube when the API quota ran out.
+  with no upload in about two years were left out. The last 25 people
+  were searched on YouTube on 2026-12-05, after the API quota reset.
 - A few people with common names were left out rather than guessed at.
 
 ## 2026-11-27: The repo moves into the Our Economy GitHub org, as `neweconomyhub.net`
