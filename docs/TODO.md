@@ -14,17 +14,20 @@ sequence — see [DECISIONS.md](DECISIONS.md#no-roadmap).
 
 ## Decided, not done
 
-- **List organizations and publications that post about the movement.**
-  Measured 2026-12-07 while rebuilding `/people`: organizations post about
-  the movement far more than individuals do, but there's nowhere to show an
-  org's social accounts yet (no `links` on `Organization`). Strong examples
-  at that check, share of recent posts on topic: GEO (Bluesky 94%, Mastodon
-  93%), Canadian Centre for the Study of Co-operatives (93%), Strange Matters
-  magazine (90%), Shared Capital Cooperative (89%), ICA Asia and Pacific
-  (87%), Co-operative Party (81%), International Cooperative Alliance (77%),
-  Co-operatives Europe (96%), USFWC (90%), Co-operatives UK (75%), plus
-  many Catalan and French co-op bodies on Mastodon. Needs a decision on
-  whether this is `links` on `Organization` or a separate "sources" type.
+- **Research passes for the organizations added from "Who to follow".**
+  Added 2026-12-07 for their accounts, without a `research` block: Co-op
+  News, GEO, Cooperatives Europe, Co-operatives UK, Canadian Centre for the
+  Study of Co-operatives, Strange Matters, Journal of Co-operative Studies,
+  ICA Asia and Pacific, Co-operative Party, Center for Economic Democracy,
+  Les Scop et les Scic, Employee Ownership Association, Shareable, RIPESS.
+  Follow content/RESEARCH.md for each. Also not yet done: more candidates
+  that passed the bar (Commons Network, IICADD, Community Shares Unit,
+  Confederation of Co-operative Housing, Public Banking Project, many
+  Catalan and French co-op bodies on Mastodon); GEO's Bluesky
+  (geocollective.bsky.social, 94% on topic, left out because its profile
+  has no bio to confirm it by); and accounts for USFWC, Self-Help Credit
+  Union and Data Commons Cooperative beyond Bluesky, whose sites didn't
+  load when checked.
 
 - **Upgrade Next and the lint stack past the 2026-10/11 advisories.**
   `npm audit` reports 12 findings as of 2026-11-27 (1 critical, 4 high, 7

@@ -1,18 +1,18 @@
 #!/usr/bin/env node
-// Measures how much of each person's recent posting is about the solidarity
+// Measures how much of each person's and organization's recent posting is about the solidarity
 // economy, on the platforms whose posts can be read without logging in:
 // Bluesky, Mastodon, and newsletters with an RSS feed (every Substack has
 // one). X, LinkedIn and Threads can't be read this way, so they're never
 // measured. See docs/DECISIONS.md (2026-12-07) for why this exists.
 //
-//   node scripts/measure-posting.mjs            # measure every living person
-//   node scripts/measure-posting.mjs slug ...   # just these people
+//   npm run measure:posting                     # every living person, every org with links
+//   npm run measure:posting -- slug ...         # just these records
 //   node scripts/measure-posting.mjs --dry-run  # print, don't write
 //
-// It writes each person's `postingCheck` block. It never adds, removes or
-// moves anyone by itself: whether a person is listed under "Posts about the
-// movement" is derived from these numbers by `postsAboutTheMovement()` in
-// src/lib/people.ts, so a reviewer sees the evidence in the diff.
+// It writes each record's `postingCheck` block. It never adds, removes or
+// moves anyone by itself: whether a record is listed as posting about the
+// movement is derived from these numbers by `postsAboutTheMovement()` in
+// src/lib/posting.ts, so a reviewer sees the evidence in the diff.
 //
 // The topic test is a keyword match, which is crude: it misses a post that
 // only names a particular co-op, and it can match a passing mention. Treat
@@ -54,6 +54,9 @@ const TOPIC_PATTERNS = [
   /non-?extractive/i,
   /new economy/i,
   /time ?banks?\b/i,
+  // Camel-case hashtags, which the word-boundary patterns above miss:
+  // #WorkerCoops, #SocialSolidarityEconomy, #CommunityOwned.
+  /#\w*(?:co-?ops?(?:\b|day)|cooperativ|coop[ée]rativ|solidarityeconom|socialeconom|econom[ií]asocial|mutualaid|workerown|employeeown|commons\b|communityown|communitywealth|landtrust|creditunion|publicbank)/i,
 ];
 
 export function isOnTopic(text) {
@@ -174,17 +177,39 @@ export async function measureLink(link) {
   };
 }
 
+// Serializes a record the way its file already lays it out: a string array
+// the file kept on one line (organizations write `"tags": ["a", "b"]`)
+// stays on one line, so a rewrite only shows the fields that changed.
+export function formatLike(record, original) {
+  const inline = new Set(
+    [...original.matchAll(/"(\w+)": \[(?:"[^"\n]*"(?:, )?)*\]/g)].map((m) => m[1]),
+  );
+  return (
+    JSON.stringify(record, null, 2).replace(
+      /^( *)"(\w+)": \[\n((?: *"[^"\n]*",?\n)*) *\]/gm,
+      (whole, indent, key, items) =>
+        inline.has(key)
+          ? `${indent}"${key}": [${items.trim().split(/,?\n\s*/).join(", ")}]`
+          : whole,
+    ) + "\n"
+  );
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes("--dry-run");
   const only = new Set(args.filter((a) => !a.startsWith("--")));
-  const dir = join(process.cwd(), "content", "people");
   const today = new Date().toISOString().slice(0, 10);
+  const files = ["people", "organizations"].flatMap((d) => {
+    const dir = join(process.cwd(), "content", d);
+    return readdirSync(dir).filter((f) => f.endsWith(".json")).sort().map((f) => join(dir, f));
+  });
 
-  for (const file of readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
-    const path = join(dir, file);
-    const person = JSON.parse(readFileSync(path, "utf8"));
+  for (const path of files) {
+    const original = readFileSync(path, "utf8");
+    const person = JSON.parse(original);
     if (person.deceased || (only.size > 0 && !only.has(person.slug))) continue;
+    if (!Array.isArray(person.links)) continue; // an organization nobody has found accounts for
     const results = [];
     for (const link of person.links.filter((l) => MEASURABLE.includes(l.platform))) {
       const r = await measureLink(link);
@@ -197,16 +222,18 @@ async function main() {
       );
     }
     if (dryRun) continue;
-    if (results.length > 0) person.postingCheck = { checkedAt: today, results };
-    else delete person.postingCheck;
-    // Keep provenance fields last, as every record has them.
-    const { note, checkedAt, sourceType, ...rest } = person;
-    const out = { ...rest, ...(note ? { note } : {}), checkedAt, sourceType };
-    writeFileSync(path, JSON.stringify(out, null, 2) + "\n");
+    // Leave every other field where it is; postingCheck goes right after links.
+    const out = {};
+    for (const [key, value] of Object.entries(person)) {
+      if (key === "postingCheck") continue;
+      out[key] = value;
+      if (key === "links" && results.length > 0) out.postingCheck = { checkedAt: today, results };
+    }
+    writeFileSync(path, formatLike(out, original));
   }
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch((err) => {
     console.error(err);
     process.exit(1);

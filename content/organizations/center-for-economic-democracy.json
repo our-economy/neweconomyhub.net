@@ -1,0 +1,40 @@
+{
+  "slug": "center-for-economic-democracy",
+  "name": "Center for Economic Democracy",
+  "description": "A Boston-based organization that funds, trains and organizes for the solidarity economy, working with groups such as the Boston Ujima Project. It posts about co-ops, participatory budgeting, community ownership and local organizing.",
+  "url": "https://economicdemocracy.us/",
+  "tags": ["solidarity-economy", "movement-building", "community-investment"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/economicdemocracy.us"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/center4econdem"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/channel/UC8KeKBaMzT6OAoFFSWTts9Q"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/center4econdem"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/economicdemocracy.us",
+        "sampled": 100,
+        "onTopic": 55,
+        "from": "2025-07-10",
+        "to": "2026-11-24"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "US"
+}

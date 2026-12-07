@@ -4,6 +4,24 @@
   "description": "The cross-sector national association for US cooperatives of every kind — agricultural, consumer, credit union, electric, housing, worker, and more — and the only one that spans all sectors, by its own description. Its mission is to develop, advance, and protect cooperative enterprise through advocacy before Congress, public awareness, and international development work that has reached more than 85 countries. It traces its history to the Cooperative League of America, organized in 1916, which became the Cooperative League of the USA (CLUSA) and later the National Cooperative Business Association (NCBA CLUSA); it now operates as U.S. Co-ops, at us.coop (the old ncbaclusa.coop domain redirects there). It runs the annual Cooperative IMPACT Conference and Hike the Hill advocacy day, maintains the Cooperative Hall of Fame through its Cooperative Development Foundation, and offers individual, cooperative, and associate memberships.",
   "url": "https://us.coop/",
   "tags": ["cooperative-business", "membership-network", "advocacy"],
+  "links": [
+    {
+      "platform": "X",
+      "url": "https://x.com/US_Coops"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/company/national-cooperative-business-association"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@USCoops"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/us_coops"
+    }
+  ],
   "sourceType": "AI_GENERATED",
   "geoScope": "US",
   "research": {

@@ -8,8 +8,10 @@
     "worker-cooperatives"
   ],
   "geoScope": "INTERNATIONAL",
+  "organizationSlugs": [
+    "cooperatives-europe"
+  ],
   "affiliations": [
-    "Cooperatives Europe",
     "CECOP-CICOPA Europe",
     "European Economic and Social Committee"
   ],
@@ -26,7 +28,7 @@
         "platform": "BLUESKY",
         "url": "https://bsky.app/profile/giuseppeguerini.bsky.social",
         "sampled": 100,
-        "onTopic": 57,
+        "onTopic": 59,
         "from": "2025-04-15",
         "to": "2026-09-25"
       }

@@ -1,0 +1,29 @@
+{
+  "slug": "co-operatives-uk",
+  "name": "Co-operatives UK",
+  "description": "The UK's national body for co-operatives: it supports, develops and campaigns for co-ops of all kinds, and publishes the yearly Co-operative Economy report on the size of the sector.",
+  "url": "https://www.uk.coop/",
+  "tags": ["membership-network", "advocacy", "cooperative-development"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/cooperativesuk.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/cooperativesuk.bsky.social",
+        "sampled": 100,
+        "onTopic": 55,
+        "from": "2026-05-15",
+        "to": "2026-12-04"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "COUNTRY",
+  "countryCode": "GB"
+}

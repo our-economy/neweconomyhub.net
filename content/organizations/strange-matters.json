@@ -1,0 +1,28 @@
+{
+  "slug": "strange-matters",
+  "name": "Strange Matters",
+  "description": "A worker-owned magazine, founded in 2020, of essays on economics, politics and culture, much of it on co-ops, worker ownership and alternatives to capitalism.",
+  "url": "https://strangematters.coop/",
+  "tags": ["media", "worker-ownership"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/strangemattersmag.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/strangemattersmag.bsky.social",
+        "sampled": 100,
+        "onTopic": 89,
+        "from": "2026-06-13",
+        "to": "2026-12-07"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "US"
+}

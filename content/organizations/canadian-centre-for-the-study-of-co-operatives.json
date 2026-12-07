@@ -1,0 +1,41 @@
+{
+  "slug": "canadian-centre-for-the-study-of-co-operatives",
+  "name": "Canadian Centre for the Study of Co-operatives",
+  "description": "An interdisciplinary research and teaching centre at the University of Saskatchewan, founded in 1984, that studies co-operatives. It posts its own research and talks, and a steady stream of co-op research and news from elsewhere.",
+  "url": "https://usaskstudies.coop/",
+  "tags": ["research", "education", "cooperative-business"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/coopstudies.bsky.social"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/CoopStudies"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/company/centreforthestudyofcooperatives"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/coop.studies"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/coopstudies.bsky.social",
+        "sampled": 100,
+        "onTopic": 93,
+        "from": "2025-11-03",
+        "to": "2026-12-04"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "COUNTRY",
+  "countryCode": "CA"
+}

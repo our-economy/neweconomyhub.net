@@ -8,8 +8,8 @@
   ],
   "geoScope": "COUNTRY",
   "countryCode": "GB",
-  "affiliations": [
-    "Co-operatives UK"
+  "organizationSlugs": [
+    "co-operatives-uk"
   ],
   "links": [
     {
@@ -24,7 +24,7 @@
         "platform": "BLUESKY",
         "url": "https://bsky.app/profile/vicarogers.bsky.social",
         "sampled": 100,
-        "onTopic": 33,
+        "onTopic": 35,
         "from": "2025-04-26",
         "to": "2026-10-07"
       }

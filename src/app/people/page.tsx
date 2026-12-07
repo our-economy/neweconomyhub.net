@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
-import { PersonList } from "@/components/PersonList";
-import { getOrganizationsBySlug, getPeople } from "@/lib/content";
+import { FollowList } from "@/components/FollowList";
+import { getOrganizations, getOrganizationsBySlug, getPeople } from "@/lib/content";
+import { postsAboutTheMovement } from "@/lib/posting";
 
-export const metadata: Metadata = { title: "People to follow" };
+export const metadata: Metadata = { title: "Who to follow" };
 
 export default function PeoplePage() {
   const people = getPeople();
   const organizationsBySlug = getOrganizationsBySlug();
+  const organizations = getOrganizations().filter(postsAboutTheMovement);
   // Every record shares one check date today; show the oldest so the note
   // never overstates how fresh the links are once records diverge.
   const oldestCheck = people.map((p) => p.checkedAt).sort()[0];
@@ -14,12 +16,12 @@ export default function PeoplePage() {
   return (
     <div className="mx-auto w-full max-w-3xl flex-1 px-6 py-12 sm:px-10 sm:py-16">
       <h1 className="text-2xl font-semibold text-zinc-950 dark:text-zinc-50">
-        People to follow
+        Who to follow
       </h1>
       <p className="mt-4 text-zinc-600 dark:text-zinc-400">
-        People who post about co-ops and the solidarity economy often enough
-        to be worth following week to week, listed first, followed by
-        well-known names who mostly post about other things. Each person is
+        People and organizations that post about co-ops and the solidarity
+        economy often enough to be worth following week to week, then
+        well-known names who mostly post about other things. Everyone is
         placed by measuring their recent posts, not by how well known they
         are. Unranked. Filter by topic, region, or the platform you use.
       </p>
@@ -34,7 +36,11 @@ export default function PeoplePage() {
           No people yet.
         </p>
       ) : (
-        <PersonList people={people} organizationsBySlug={organizationsBySlug} />
+        <FollowList
+          people={people}
+          organizations={organizations}
+          organizationsBySlug={organizationsBySlug}
+        />
       )}
     </div>
   );

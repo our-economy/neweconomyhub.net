@@ -8,8 +8,10 @@
   ],
   "geoScope": "COUNTRY",
   "countryCode": "GB",
+  "organizationSlugs": [
+    "co-operative-party"
+  ],
   "affiliations": [
-    "Co-operative Party",
     "UK Parliament"
   ],
   "links": [

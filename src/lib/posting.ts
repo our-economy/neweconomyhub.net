@@ -1,8 +1,8 @@
-import type { Person, PostingCheckResult } from "@/lib/content-types";
+import type { PostingCheck, PostingCheckResult } from "@/lib/content-types";
 
 // The bar for "posts about the movement", applied to one measured platform.
-// A person meets it if any of their measured platforms does. See
-// docs/DECISIONS.md (2026-12-07) for why these numbers.
+// A person or organization meets it if any of their measured platforms
+// does. See docs/DECISIONS.md (2026-12-07) for why these numbers.
 
 /** At least this share of their recent posts is about the movement... */
 export const MIN_ON_TOPIC_SHARE = 0.2;
@@ -26,10 +26,17 @@ export function meetsBar(result: PostingCheckResult, checkedAt: string): boolean
   );
 }
 
-export function postsAboutTheMovement(person: Person): boolean {
-  const check = person.postingCheck;
+export function isQuiet(result: PostingCheckResult, checkedAt: string): boolean {
+  return (Date.parse(checkedAt) - Date.parse(result.to)) / DAY > MAX_DAYS_SINCE_LAST_POST;
+}
+
+export function postsAboutTheMovement(record: {
+  deceased?: boolean;
+  postingCheck?: PostingCheck;
+}): boolean {
+  const check = record.postingCheck;
   return (
-    !person.deceased &&
+    !record.deceased &&
     check !== undefined &&
     check.results.some((r) => meetsBar(r, check.checkedAt))
   );

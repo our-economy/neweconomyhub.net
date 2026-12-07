@@ -4,6 +4,33 @@
   "description": "The charity that supports the Transition Towns movement, which began in Britain and Ireland in 2006 and has grown into an international network of local community groups in some 70 countries. Transition groups are independent and locally led — community gardens, repair cafés, local food, renewable energy, new local businesses, sustainable transport — and share the aims of reducing dependence on fossil fuels, strengthening local economies, and building community. Regional and national hubs support groups with training, events, and funding connections; the international charity, organized sociocratically, offers guidance and training, connects groups and hubs, and works on policy. Its site lists 1,002 registered groups, 363 of them recently active, and more than 14,700 participants. It also runs Community Waves, a social platform for people doing community-led change, and an Inner and Cultural Transformation circle with online sessions.",
   "url": "https://transitionnetwork.org/",
   "tags": ["community", "movement-building", "solidarity-economy"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/transition-network.bsky.social"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/transitiontowns"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/user/TransitionTowns"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/transition-network.bsky.social",
+        "sampled": 100,
+        "onTopic": 5,
+        "from": "2026-02-18",
+        "to": "2026-12-03"
+      }
+    ]
+  },
   "sourceType": "AI_GENERATED",
   "geoScope": "INTERNATIONAL",
   "research": {

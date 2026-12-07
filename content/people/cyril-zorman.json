@@ -9,8 +9,10 @@
   ],
   "geoScope": "COUNTRY",
   "countryCode": "FR",
+  "organizationSlugs": [
+    "les-scop-et-les-scic"
+  ],
   "affiliations": [
-    "Confédération générale des Scop et des Scic",
     "Probesys"
   ],
   "links": [

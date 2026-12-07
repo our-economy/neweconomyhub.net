@@ -1,0 +1,28 @@
+{
+  "slug": "ica-asia-and-pacific",
+  "name": "ICA Asia and Pacific",
+  "description": "The Asia and Pacific regional office of the International Cooperative Alliance, established in 1960. It posts news of co-operatives and co-op policy across the region, and its own training and events.",
+  "url": "https://www.ica-ap.coop/",
+  "tags": ["membership-network", "cooperative-development"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/icaasiaandpacific.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/icaasiaandpacific.bsky.social",
+        "sampled": 100,
+        "onTopic": 88,
+        "from": "2026-04-27",
+        "to": "2026-12-02"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "INTERNATIONAL"
+}

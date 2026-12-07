@@ -4,6 +4,41 @@
   "description": "Works to turn the ideas of Doughnut Economics — economies that meet the needs of all people within the means of the living planet, \"regenerative and distributive by design\" — into practice. Founded as a UK Community Interest Company in July 2019, it launched an online Community Platform in September 2020 where practitioners worldwide share open-source tools, stories, and events, and works across communities and art, business, cities and regions, schools, research, and government policy. Its own role is thought leadership, policy influence, and co-creating tools with the community, most of which are made by community members rather than the DEAL team. It also convenes Global Donut Days, an annual community-led festival of local and online events.",
   "url": "https://doughnuteconomics.org/",
   "tags": ["research", "education", "movement-building"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/doughnuteconomics.bsky.social"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/DoughnutEcon"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/company/doughnut-economics-action-lab-deal"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/channel/UCm6zm_lCoEuOM4KdirgAvdw"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/doughnuteconomics"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/doughnuteconomics.bsky.social",
+        "sampled": 100,
+        "onTopic": 3,
+        "from": "2025-09-30",
+        "to": "2026-12-01"
+      }
+    ]
+  },
   "sourceType": "AI_GENERATED",
   "geoScope": "INTERNATIONAL",
   "research": {

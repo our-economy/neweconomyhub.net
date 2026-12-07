@@ -1,0 +1,28 @@
+{
+  "slug": "journal-of-co-operative-studies",
+  "name": "Journal of Co-operative Studies",
+  "description": "A non-profit international journal, published by the UK Society for Co-operative Studies, linking research and practice across co-operative sectors. Its account shares new articles and co-op research from other journals.",
+  "url": "https://www.ukscs.coop/pages/journal-of-co-operative-studies",
+  "tags": ["research", "cooperative-business"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/coopstudiesjournal.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/coopstudiesjournal.bsky.social",
+        "sampled": 100,
+        "onTopic": 88,
+        "from": "2025-02-18",
+        "to": "2026-11-28"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "INTERNATIONAL"
+}

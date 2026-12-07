@@ -4,6 +4,33 @@
   "description": "A research, community-building, and advocacy hub, based at The New School in New York, for platform cooperatives — businesses that sell goods or services mainly through a website, app, or protocol and are owned and democratically governed by their workers and users, as an alternative to venture-funded platforms. PCC says it supports hundreds of platform co-op businesses with tens of thousands of worker-owners worldwide. It has run a conference most years since 2014, publishes research and a large blog of case studies from around the world, runs a fellowship through its Institute for the Cooperative Digital Economy (ICDE), and has sister organizations and working groups in Japan, Hong Kong, Sweden, Australia, Germany, Italy, and Thailand. Affiliates include the U.S. Federation of Worker Cooperatives, the U.S. Solidarity Economy Network, the Sustainable Economies Law Center, NCBA, and the Oxford Internet Institute.",
   "url": "https://platform.coop/",
   "tags": ["platform-cooperatives", "research", "cooperative-development"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/pcc-global.bsky.social"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/platformcoop"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/platform.coop"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/pcc-global.bsky.social",
+        "sampled": 19,
+        "onTopic": 17,
+        "from": "2024-12-03",
+        "to": "2025-10-16"
+      }
+    ]
+  },
   "sourceType": "AI_GENERATED",
   "geoScope": "INTERNATIONAL",
   "research": {

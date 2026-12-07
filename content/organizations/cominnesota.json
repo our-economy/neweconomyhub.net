@@ -4,6 +4,12 @@
   "description": "A statewide hub for cross-sector cooperation in Minnesota — which has more cooperatives than any other state — started in late 2011 by volunteers asking why the state's co-ops didn't collaborate and promote themselves across sectors. It works to raise public awareness of co-ops, connect credit unions, rural electric, worker, agricultural, housing, consumer, purchasing, and other co-ops, and is building a Minnesota Cooperative Directory. A program managed by CoNorth (formerly Northcountry Cooperative Foundation), guided by a steering committee drawn from each co-op sector, and funded in part by the McKnight Foundation and a USDA Rural Cooperative Development Grant. Runs Co-ops 101 sessions, a policy workgroup, and the LaunchBox starter resource for people new to the co-op model.",
   "url": "https://www.cominnesota.coop/",
   "tags": ["cooperative-business", "membership-network", "education"],
+  "links": [
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/company/cominnesota"
+    }
+  ],
   "sourceType": "AI_GENERATED",
   "geoScope": "US",
   "research": {

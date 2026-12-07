@@ -8,9 +8,11 @@
     "philanthropy"
   ],
   "geoScope": "US",
+  "organizationSlugs": [
+    "center-for-economic-democracy"
+  ],
   "affiliations": [
-    "One Project",
-    "Center for Economic Democracy"
+    "One Project"
   ],
   "links": [
     {
