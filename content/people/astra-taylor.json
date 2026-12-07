@@ -25,6 +25,27 @@
       "url": "https://x.com/astradisastra"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/astra.bsky.social",
+        "sampled": 100,
+        "onTopic": 0,
+        "from": "2026-10-12",
+        "to": "2026-12-07"
+      },
+      {
+        "platform": "SUBSTACK",
+        "url": "https://astrataylor.substack.com",
+        "sampled": 10,
+        "onTopic": 0,
+        "from": "2025-06-18",
+        "to": "2026-08-19"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

@@ -30,6 +30,19 @@
       "url": "https://www.youtube.com/@mollyscottcato4279"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/greenpartymolly.bsky.social",
+        "sampled": 100,
+        "onTopic": 1,
+        "from": "2026-10-17",
+        "to": "2026-12-03"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

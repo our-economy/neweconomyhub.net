@@ -1,0 +1,37 @@
+{
+  "slug": "e-j-hartley",
+  "name": "E J Hartley",
+  "description": "A running feed of community-owned and co-operative projects: pubs, energy, housing and local economies",
+  "tags": [
+    "community",
+    "cooperative-business",
+    "community-wealth-building"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/idoneathunk.bsky.social"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://communitychangemenu.wordpress.com/",
+      "label": "Community Change Menu"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/idoneathunk.bsky.social",
+        "sampled": 100,
+        "onTopic": 25,
+        "from": "2026-05-29",
+        "to": "2026-12-04"
+      }
+    ]
+  },
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

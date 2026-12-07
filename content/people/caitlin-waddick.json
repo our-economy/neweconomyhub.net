@@ -1,0 +1,32 @@
+{
+  "slug": "caitlin-waddick",
+  "name": "Caitlin Waddick",
+  "description": "Solidarity economics and platform co-ops, including social.coop's own life as a co-op",
+  "tags": [
+    "solidarity-economy",
+    "platform-cooperatives"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "links": [
+    {
+      "platform": "MASTODON",
+      "url": "https://social.coop/@CaitlinWaddick"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "MASTODON",
+        "url": "https://social.coop/@CaitlinWaddick",
+        "sampled": 80,
+        "onTopic": 20,
+        "from": "2026-09-17",
+        "to": "2026-12-04"
+      }
+    ]
+  },
+  "note": "Also posts about city planning, permaculture and politics.",
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

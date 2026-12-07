@@ -1,0 +1,29 @@
+{
+  "slug": "les-scop-et-les-scic",
+  "name": "Les Scop et les Scic",
+  "description": "The network of France's worker co-operatives (Scop) and multi-stakeholder co-operatives (Scic), run by their confederation, the Confédération générale des Scop et des Scic. It posts, in French, about its member co-ops, conversions of businesses to co-ops, and the social and solidarity economy.",
+  "url": "https://www.les-scop.coop/",
+  "tags": ["membership-network", "worker-cooperatives", "cooperative-development"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/lesscopetscic.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/lesscopetscic.bsky.social",
+        "sampled": 100,
+        "onTopic": 59,
+        "from": "2026-05-08",
+        "to": "2026-12-07"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "COUNTRY",
+  "countryCode": "FR"
+}

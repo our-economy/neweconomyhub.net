@@ -14,6 +14,21 @@ sequence — see [DECISIONS.md](DECISIONS.md#no-roadmap).
 
 ## Decided, not done
 
+- **Research passes for the organizations added from "Who to follow".**
+  Added 2026-12-07 for their accounts, without a `research` block: Co-op
+  News, GEO, Cooperatives Europe, Co-operatives UK, Canadian Centre for the
+  Study of Co-operatives, Strange Matters, Journal of Co-operative Studies,
+  ICA Asia and Pacific, Co-operative Party, Center for Economic Democracy,
+  Les Scop et les Scic, Employee Ownership Association, Shareable, RIPESS.
+  Follow content/RESEARCH.md for each. Also not yet done: more candidates
+  that passed the bar (Commons Network, IICADD, Community Shares Unit,
+  Confederation of Co-operative Housing, Public Banking Project, many
+  Catalan and French co-op bodies on Mastodon); GEO's Bluesky
+  (geocollective.bsky.social, 94% on topic, left out because its profile
+  has no bio to confirm it by); and accounts for USFWC, Self-Help Credit
+  Union and Data Commons Cooperative beyond Bluesky, whose sites didn't
+  load when checked.
+
 - **Upgrade Next and the lint stack past the 2026-10/11 advisories.**
   `npm audit` reports 12 findings as of 2026-11-27 (1 critical, 4 high, 7
   moderate) against Next 16.3.4, transitive build tooling, and

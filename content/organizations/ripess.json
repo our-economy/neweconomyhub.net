@@ -1,0 +1,44 @@
+{
+  "slug": "ripess",
+  "name": "RIPESS",
+  "description": "The Intercontinental Network for the Promotion of the Social Solidarity Economy: a network of continental solidarity-economy networks in Africa, Asia, Europe, Latin America and the Caribbean, North America and Oceania, running for more than 25 years. It posts in English, French and Spanish.",
+  "url": "https://www.ripess.org/",
+  "tags": ["solidarity-economy", "membership-network"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/ripessinter.bsky.social"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/ripesstwit"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/company/ripess"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/channel/UCkDfxnnzEhKxaINk3HlEaiA"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/ripess_inter"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/ripessinter.bsky.social",
+        "sampled": 100,
+        "onTopic": 61,
+        "from": "2025-02-21",
+        "to": "2026-10-31"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "INTERNATIONAL"
+}

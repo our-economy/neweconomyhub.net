@@ -1,0 +1,32 @@
+{
+  "slug": "cooperatives-europe",
+  "name": "Cooperatives Europe",
+  "description": "The European regional organization of the International Cooperative Alliance, representing co-operative enterprises across Europe to EU institutions. It posts EU policy news on the social economy and co-ops, and news from its member federations.",
+  "url": "https://coopseurope.coop/",
+  "tags": ["membership-network", "advocacy", "cooperative-business"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/coopseurope.eurosky.social"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/CoopsEurope"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/coopseurope.eurosky.social",
+        "sampled": 100,
+        "onTopic": 85,
+        "from": "2026-02-19",
+        "to": "2026-12-07"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "INTERNATIONAL"
+}

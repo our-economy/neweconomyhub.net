@@ -1,0 +1,40 @@
+{
+  "slug": "cyril-zorman",
+  "name": "Cyril Zorman",
+  "description": "French worker co-ops (Scop) and multi-stakeholder co-ops (Scic), from the president of their federation",
+  "tags": [
+    "worker-cooperatives",
+    "cooperative-business",
+    "public-policy"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "FR",
+  "organizationSlugs": [
+    "les-scop-et-les-scic"
+  ],
+  "affiliations": [
+    "Probesys"
+  ],
+  "links": [
+    {
+      "platform": "MASTODON",
+      "url": "https://mastodon.scop.coop/@cyrilz"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "MASTODON",
+        "url": "https://mastodon.scop.coop/@cyrilz",
+        "sampled": 80,
+        "onTopic": 53,
+        "from": "2025-11-14",
+        "to": "2026-11-22"
+      }
+    ]
+  },
+  "note": "Posts in French.",
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

@@ -73,6 +73,14 @@ export interface Organization extends Provenance, Geography {
   activityLevel?: number;
   memberCount?: number;
   research?: ResearchPass;
+  /**
+   * Where the organization posts: its Bluesky, Mastodon, newsletter and so
+   * on. `url` stays its website. Optional, unlike a person's, because most
+   * records were written before anyone looked.
+   */
+  links?: ChannelLink[];
+  /** As on `Person`: written by `npm run measure:posting`. */
+  postingCheck?: PostingCheck;
 }
 
 export type Weekday = "MO" | "TU" | "WE" | "TH" | "FR" | "SA" | "SU";
@@ -209,7 +217,7 @@ export interface Forum extends Provenance, Geography {
   organizationSlugs?: string[];
 }
 
-export type PersonLinkPlatform =
+export type ChannelPlatform =
   | "BLUESKY"
   | "SUBSTACK"
   | "NEWSLETTER"
@@ -221,9 +229,9 @@ export type PersonLinkPlatform =
   | "PODCAST"
   | "WEBSITE";
 
-/** One place to follow or read a person. */
-export interface PersonLink {
-  platform: PersonLinkPlatform;
+/** One place to follow or read a person or an organization. */
+export interface ChannelLink {
+  platform: ChannelPlatform;
   url: string;
   /**
    * Shown alongside the platform when the platform alone isn't enough: a
@@ -254,13 +262,41 @@ export interface Person extends Provenance, Geography {
    * Empty is a real result — channels were looked for and none could be
    * confirmed — not a gap. `checkedAt` says when.
    */
-  links: PersonLink[];
+  links: ChannelLink[];
   /** Caveats a follower should know: a dormant account, a probable match. */
   note?: string;
   /** Still widely read; nothing to follow. Listed separately. */
   deceased?: boolean;
   /** ISO date the links (and their activity) were last checked. */
   checkedAt: string;
+  /**
+   * What share of their recent posts is about the movement, per readable
+   * platform. Written by `npm run measure:posting`, never by hand; whether
+   * someone counts as posting about the movement is derived from it in
+   * src/lib/posting.ts. Absent when they have no readable platform (only X,
+   * LinkedIn, YouTube...), which the page says.
+   */
+  postingCheck?: PostingCheck;
+}
+
+/** The platforms whose posts can be read without logging in. */
+export type MeasuredPlatform = "BLUESKY" | "MASTODON" | "SUBSTACK" | "NEWSLETTER";
+
+export interface PostingCheck {
+  checkedAt: string;
+  results: PostingCheckResult[];
+}
+
+/** One measured link: of the `sampled` most recent posts, `onTopic` were about the movement. */
+export interface PostingCheckResult {
+  platform: MeasuredPlatform;
+  /** One of the person's `links`. */
+  url: string;
+  sampled: number;
+  onTopic: number;
+  /** Dates of the oldest and newest post in the sample. */
+  from: string;
+  to: string;
 }
 
 export interface BlogPost {

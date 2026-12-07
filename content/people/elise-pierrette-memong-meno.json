@@ -7,9 +7,11 @@
   ],
   "geoScope": "COUNTRY",
   "countryCode": "CM",
+  "organizationSlugs": [
+    "ripess"
+  ],
   "affiliations": [
-    "RESSCAM",
-    "RIPESS"
+    "RESSCAM"
   ],
   "links": [],
   "checkedAt": "2026-12-03",

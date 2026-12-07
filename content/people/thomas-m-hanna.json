@@ -23,6 +23,19 @@
       "url": "https://x.com/ThomasMHanna"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/thomasmhanna.bsky.social",
+        "sampled": 18,
+        "onTopic": 6,
+        "from": "2024-11-15",
+        "to": "2026-10-29"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

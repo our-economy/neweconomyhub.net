@@ -4,6 +4,16 @@
   "description": "A US nonprofit, founded in 2014, that helps business owners sell their companies to their employees — framing employee ownership as a succession and exit strategy that secures a fair price for the owner while letting workers build equity. It advises on full and partial transitions (including through its Catalyst Fund), runs regional data studies on business and workforce numbers with local governments and economic-development partners to keep jobs in place, and works on policy to scale employee ownership nationally. Much of its outreach is webinars and mixers for business owners, co-hosted with Small Business Development Centers and regional partners across the country. A member of the Ashoka network.",
   "url": "https://project-equity.org/",
   "tags": ["worker-ownership", "cooperative-development", "education"],
+  "links": [
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/channel/UC8icvE0SUF087QVZ_V4BIRg"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/project.equity"
+    }
+  ],
   "sourceType": "AI_GENERATED",
   "geoScope": "US",
   "research": {

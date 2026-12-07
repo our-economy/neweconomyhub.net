@@ -1,0 +1,39 @@
+{
+  "slug": "timothee-duverger",
+  "name": "Timothée Duverger",
+  "description": "France's social and solidarity economy (ESS): policy, history and regular columns",
+  "tags": [
+    "solidarity-economy",
+    "public-policy",
+    "research"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "FR",
+  "affiliations": [
+    "Chaire TerrESS, Sciences Po Bordeaux",
+    "Alternatives Économiques",
+    "Fondation Jean-Jaurès"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/tduverger.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/tduverger.bsky.social",
+        "sampled": 100,
+        "onTopic": 33,
+        "from": "2025-04-04",
+        "to": "2026-12-03"
+      }
+    ]
+  },
+  "note": "Posts in French.",
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "andy-douglas",
+  "name": "Andy Douglas",
+  "description": "Essays on economic democracy: worker ownership, fan-owned clubs, and co-op economies from Italy to Kerala",
+  "tags": [
+    "worker-ownership",
+    "solidarity-economy"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "links": [
+    {
+      "platform": "SUBSTACK",
+      "url": "https://economicdemocracynow.substack.com",
+      "label": "Economic Democracy Now"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "SUBSTACK",
+        "url": "https://economicdemocracynow.substack.com",
+        "sampled": 20,
+        "onTopic": 15,
+        "from": "2026-07-14",
+        "to": "2026-12-02"
+      }
+    ]
+  },
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

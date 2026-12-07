@@ -25,6 +25,19 @@
       "url": "https://x.com/ellenhbrown"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "SUBSTACK",
+        "url": "https://ellenbrown.substack.com",
+        "sampled": 20,
+        "onTopic": 4,
+        "from": "2025-08-26",
+        "to": "2026-12-04"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

@@ -4,6 +4,20 @@
   "description": "A cooperative business, arts, and investment ecosystem built by and for Boston's working-class Black, Indigenous, and communities of color. Takes its name from \"ujima\" (Swahili for collective work and responsibility). Runs a democratically governed community investment fund that residents and members vote on, alongside business support and cultural organizing, aiming to build local economic democracy rather than rely on extractive outside capital. A New Economy Coalition member organization.",
   "url": "https://www.ujimaboston.com/",
   "tags": ["solidarity-economy", "community-investment", "cooperative-business", "bipoc-led"],
+  "links": [
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/company/ujimaboston"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@ujimaboston"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/ujimaboston"
+    }
+  ],
   "sourceType": "AI_GENERATED",
   "geoScope": "US",
   "research": {

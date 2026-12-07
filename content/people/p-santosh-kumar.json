@@ -1,0 +1,35 @@
+{
+  "slug": "p-santosh-kumar",
+  "name": "P. Santosh Kumar",
+  "description": "Co-operative law and the global co-op movement: legislation, ICA agreements and co-op stories from Asia and beyond",
+  "tags": [
+    "legal",
+    "cooperative-business"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "organizationSlugs": [
+    "international-cooperative-alliance"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/ps-kumar.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/ps-kumar.bsky.social",
+        "sampled": 33,
+        "onTopic": 20,
+        "from": "2025-08-18",
+        "to": "2026-11-05"
+      }
+    ]
+  },
+  "note": "Small account; mostly shares ICA and Co-op News items.",
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

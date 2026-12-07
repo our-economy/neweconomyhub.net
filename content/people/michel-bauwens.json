@@ -21,6 +21,19 @@
       "url": "https://x.com/mbauwens"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "SUBSTACK",
+        "url": "https://4thgenerationcivilization.substack.com",
+        "sampled": 20,
+        "onTopic": 13,
+        "from": "2026-06-21",
+        "to": "2026-12-02"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

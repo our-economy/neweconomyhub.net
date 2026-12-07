@@ -22,6 +22,19 @@
       "url": "https://www.linkedin.com/in/sampizzigati/"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/sgp.bsky.social",
+        "sampled": 100,
+        "onTopic": 0,
+        "from": "2026-09-27",
+        "to": "2026-12-06"
+      }
+    ]
+  },
   "checkedAt": "2026-12-03",
   "sourceType": "AI_GENERATED"
 }

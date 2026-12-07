@@ -443,8 +443,25 @@ function checkPerson(file, person, orgSlugs) {
     error(file, "`links` must be an array — use [] when no channel could be confirmed, so that result is recorded");
     return;
   }
+  const seen = checkLinks(file, person.links);
+  if (person.postingCheck !== undefined) checkPostingCheck(file, person, seen);
+}
+
+/** Organizations may carry the same channel links as people; optional. */
+function checkOrganizationChannels(file, org) {
+  if (org.links === undefined) {
+    if (org.postingCheck !== undefined) error(file, "`postingCheck` without `links` — there's nothing it could have measured");
+    return;
+  }
+  if (!Array.isArray(org.links)) return error(file, "`links` must be an array");
+  const seen = checkLinks(file, org.links);
+  if (org.postingCheck !== undefined) checkPostingCheck(file, org, seen);
+}
+
+/** Checks each link and returns the set of their URLs. */
+function checkLinks(file, links) {
   const seen = new Set();
-  person.links.forEach((link, i) => {
+  links.forEach((link, i) => {
     const at = `links[${i}]`;
     if (!isPlainObject(link)) return error(file, `${at} must be an object`);
     if (!PERSON_LINK_PLATFORMS.includes(link.platform)) {
@@ -459,6 +476,34 @@ function checkPerson(file, person, orgSlugs) {
     if (link.label !== undefined && !isNonEmptyString(link.label)) error(file, `${at}.label must be a non-empty string`);
     if (seen.has(link.url)) error(file, `${at} duplicates an earlier link (${link.url})`);
     seen.add(link.url);
+  });
+  return seen;
+}
+
+// Written by scripts/measure-posting.mjs; this catches hand edits and links
+// that changed after the measurement.
+const MEASURED_PLATFORMS = ["BLUESKY", "MASTODON", "SUBSTACK", "NEWSLETTER"];
+
+function checkPostingCheck(file, record, linkUrls) {
+  const check = record.postingCheck;
+  if (!isPlainObject(check)) return error(file, "`postingCheck` must be an object");
+  if (record.deceased === true) error(file, "`postingCheck` on a deceased person — there's nothing to follow");
+  if (!isIsoDate(check.checkedAt)) error(file, "`postingCheck.checkedAt` must be a YYYY-MM-DD date");
+  else if (Date.parse(check.checkedAt) - Date.now() > 86_400_000) error(file, "`postingCheck.checkedAt` is in the future");
+  if (!Array.isArray(check.results) || check.results.length === 0) {
+    return error(file, "`postingCheck.results` must be a non-empty array — remove `postingCheck` if nothing could be measured");
+  }
+  check.results.forEach((r, i) => {
+    const at = `postingCheck.results[${i}]`;
+    if (!isPlainObject(r)) return error(file, `${at} must be an object`);
+    if (!MEASURED_PLATFORMS.includes(r.platform)) error(file, `${at}.platform must be one of ${MEASURED_PLATFORMS.join(", ")}`);
+    if (!linkUrls.has(r.url)) error(file, `${at}.url ${JSON.stringify(r.url)} isn't one of this record's links — re-run \`npm run measure:posting\``);
+    const counts = Number.isInteger(r.sampled) && Number.isInteger(r.onTopic) && r.sampled > 0 && r.onTopic >= 0;
+    if (!counts) error(file, `${at} needs whole-number \`sampled\` (> 0) and \`onTopic\` (>= 0)`);
+    else if (r.onTopic > r.sampled) error(file, `${at}.onTopic is more than \`sampled\``);
+    if (!isIsoDate(r.from) || !isIsoDate(r.to)) error(file, `${at}.from and .to must be YYYY-MM-DD dates`);
+    else if (r.from > r.to) error(file, `${at}.from is after .to`);
+    else if (isIsoDate(check.checkedAt) && r.to > check.checkedAt) error(file, `${at}.to is after \`postingCheck.checkedAt\``);
   });
 }
 
@@ -495,6 +540,7 @@ function main() {
     if (data.activityLevel !== undefined && ![1, 2, 3, 4, 5].includes(data.activityLevel)) {
       error(file, "`activityLevel` must be an integer 1-5");
     }
+    checkOrganizationChannels(file, data);
   }
 
   const eventSeen = new Map();

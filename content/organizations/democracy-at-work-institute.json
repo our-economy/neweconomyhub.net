@@ -4,6 +4,12 @@
   "description": "A grant-funded \"think-and-do tank\" that works to advance the worker cooperative field through research, training, and cooperative business development, with a focus on communities that are economically and socially marginalized. Launched in 2013 as USFWC's educational project before incorporating as its own affiliated nonprofit; the two remain distinct organizations that partner closely. Runs the School for Democratic Management, a Workers to Owners business-conversion initiative, and an Employee Ownership Cities program. Co-hosts the annual Worker Co-op Conference with the U.S. Federation of Worker Cooperatives. Based in San Diego, CA.",
   "url": "https://institute.coop/",
   "tags": ["worker-cooperatives", "cooperative-development", "research"],
+  "links": [
+    {
+      "platform": "X",
+      "url": "https://x.com/WeAreDAWI"
+    }
+  ],
   "sourceType": "AI_GENERATED",
   "geoScope": "US",
   "research": {

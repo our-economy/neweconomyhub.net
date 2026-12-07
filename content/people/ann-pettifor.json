@@ -35,6 +35,27 @@
       "url": "https://www.annpettifor.com/"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/annpettifor.bsky.social",
+        "sampled": 100,
+        "onTopic": 0,
+        "from": "2026-11-16",
+        "to": "2026-12-07"
+      },
+      {
+        "platform": "SUBSTACK",
+        "url": "https://annpettifor.substack.com",
+        "sampled": 20,
+        "onTopic": 0,
+        "from": "2026-05-28",
+        "to": "2026-12-02"
+      }
+    ]
+  },
   "checkedAt": "2026-12-03",
   "sourceType": "AI_GENERATED"
 }

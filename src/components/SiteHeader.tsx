@@ -7,6 +7,7 @@ const links = [
   { href: "/events", label: "Events" },
   { href: "/forums", label: "Forums" },
   { href: "/map", label: "Organizations" },
+  { href: "/people", label: "Who to follow" },
   { href: "/blog", label: "Blog" },
 ];
 

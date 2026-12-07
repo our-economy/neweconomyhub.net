@@ -21,6 +21,19 @@
       "url": "https://x.com/ceisenstein"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "SUBSTACK",
+        "url": "https://charleseisenstein.substack.com",
+        "sampled": 20,
+        "onTopic": 0,
+        "from": "2026-04-29",
+        "to": "2026-11-30"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

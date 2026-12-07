@@ -1,0 +1,40 @@
+{
+  "slug": "co-op-news",
+  "name": "Co-op News",
+  "description": "An independent news publication about co-operatives worldwide, founded in Manchester in 1871 and itself owned by co-operatives. It publishes daily online news and a monthly magazine covering co-ops of every kind (consumer, worker, housing, agricultural, financial), the International Cooperative Alliance, and co-op policy in the UK and elsewhere.",
+  "url": "https://www.thenews.coop/",
+  "tags": ["media", "cooperative-business"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/coopnews.bsky.social"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/coopnews"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/company/co-operative-news"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/coopnews"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/coopnews.bsky.social",
+        "sampled": 100,
+        "onTopic": 100,
+        "from": "2026-10-02",
+        "to": "2026-12-05"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "INTERNATIONAL"
+}

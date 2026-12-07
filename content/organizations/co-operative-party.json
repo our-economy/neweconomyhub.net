@@ -1,0 +1,29 @@
+{
+  "slug": "co-operative-party",
+  "name": "Co-operative Party",
+  "description": "The political party of the UK co-operative movement, which stands joint candidates with the Labour Party. It posts its campaigns and policy on co-ops, community ownership and mutuals, and its MPs' work in Parliament.",
+  "url": "https://party.coop/",
+  "tags": ["advocacy", "cooperative-business"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/coopparty.party.coop"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/coopparty.party.coop",
+        "sampled": 100,
+        "onTopic": 81,
+        "from": "2026-09-17",
+        "to": "2026-12-04"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "COUNTRY",
+  "countryCode": "GB"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "shaun-murdock",
+  "name": "Shaun Murdock",
+  "description": "Social finance and the language of the social economy; shares co-op and commons writing from French, Spanish, Italian, Portuguese and Catalan",
+  "tags": [
+    "money-and-finance",
+    "solidarity-economy",
+    "commons"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "links": [
+    {
+      "platform": "MASTODON",
+      "url": "https://social.coop/@shaunmurdock"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://rootandbranch.online",
+      "label": "Root & Branch"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "MASTODON",
+        "url": "https://social.coop/@shaunmurdock",
+        "sampled": 33,
+        "onTopic": 29,
+        "from": "2026-07-17",
+        "to": "2026-12-04"
+      }
+    ]
+  },
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

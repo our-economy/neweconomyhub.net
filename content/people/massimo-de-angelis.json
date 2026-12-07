@@ -16,6 +16,19 @@
       "url": "https://x.com/mda_commoning"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "SUBSTACK",
+        "url": "https://aworldincommon.substack.com",
+        "sampled": 15,
+        "onTopic": 3,
+        "from": "2025-02-03",
+        "to": "2026-10-02"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

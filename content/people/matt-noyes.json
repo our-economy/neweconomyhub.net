@@ -1,0 +1,35 @@
+{
+  "slug": "matt-noyes",
+  "name": "Matt Noyes",
+  "description": "Solidarity economy and co-op organizing and education: Mondragon, GEO, commoning",
+  "tags": [
+    "solidarity-economy",
+    "education",
+    "worker-cooperatives"
+  ],
+  "geoScope": "US",
+  "organizationSlugs": [
+    "grassroots-economic-organizing"
+  ],
+  "links": [
+    {
+      "platform": "MASTODON",
+      "url": "https://social.coop/@Matt_Noyes"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "MASTODON",
+        "url": "https://social.coop/@Matt_Noyes",
+        "sampled": 80,
+        "onTopic": 32,
+        "from": "2026-10-08",
+        "to": "2026-12-07"
+      }
+    ]
+  },
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

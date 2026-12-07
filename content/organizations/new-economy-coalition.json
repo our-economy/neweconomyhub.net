@@ -4,6 +4,33 @@
   "description": "A membership network of 200+ nonprofits, mission-driven businesses, grassroots groups, and sectoral associations across the US working to build the scale and power of the solidarity economy movement, with a stated focus on Black, Indigenous, and working-class communities. Founded in 2012 (as a successor to the New Economics Institute). Since 2021 it has operated as a worker self-directed nonprofit with no executive director; decisions are made collectively by staff and elected board representatives through adapted sociocracy.",
   "url": "https://neweconomy.net/",
   "tags": ["solidarity-economy", "membership-network", "movement-building", "bipoc-led"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/us-neweconomy.bsky.social"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/NewEconomics"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/neweconomycoalition"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/us-neweconomy.bsky.social",
+        "sampled": 7,
+        "onTopic": 5,
+        "from": "2025-03-25",
+        "to": "2025-08-14"
+      }
+    ]
+  },
   "activityLevel": 4,
   "memberCount": 200,
   "sourceType": "AI_GENERATED",

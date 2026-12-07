@@ -115,11 +115,29 @@ reasoning is in DECISIONS.md (2026-12-04). In brief:
 - **`note`** holds caveats a follower needs, such as a dormant account or a
   probable-but-unconfirmed match.
 - **`deceased: true`** puts someone in "Still worth reading".
+- **`postingCheck`** records what share of their recent posts is about the
+  movement, per readable platform (Bluesky, Mastodon, newsletter feeds):
+  `{checkedAt, results: [{platform, url, sampled, onTopic, from, to}]}`.
+  It's written by `npm run measure:posting`, never by hand. Whether someone
+  is listed under "Posts about the movement" is derived from it in
+  `src/lib/posting.ts`, not stored. DECISIONS.md (2026-12-07) explains.
 
 The validator checks that a link's host matches its platform (a `BLUESKY`
 link must be on `bsky.app`). It also rejects duplicate links and checks
 that `organizationSlugs` resolve. It warns when `checkedAt` is over a year
-old.
+old. It checks that each `postingCheck` result points at one of the
+person's links and has consistent counts and dates.
+
+## Organization channels (`Organization.links`, `Organization.postingCheck`)
+
+Organizations take the same `links` (`ChannelLink`) and `postingCheck` as
+people, so `npm run measure:posting` measures both against one bar. Unlike a
+person's, `links` is optional: most organization records were written before
+anyone looked for their accounts, and an absent field means "not looked",
+not "none". `url` stays the organization's website. An organization that
+meets the bar is listed on "Who to follow" (`/people`); every organization
+with links shows them on its own page. A `postingCheck` without `links` is
+an error. DECISIONS.md (2026-12-07, organizations) explains.
 
 ## Activity signals
 

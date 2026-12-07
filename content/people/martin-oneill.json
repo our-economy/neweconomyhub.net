@@ -24,6 +24,27 @@
       "url": "https://x.com/martin_oneill"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/martinoneill.bsky.social",
+        "sampled": 100,
+        "onTopic": 11,
+        "from": "2026-03-13",
+        "to": "2026-12-02"
+      },
+      {
+        "platform": "SUBSTACK",
+        "url": "https://martinoneillyork.substack.com",
+        "sampled": 4,
+        "onTopic": 1,
+        "from": "2025-07-17",
+        "to": "2026-11-08"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

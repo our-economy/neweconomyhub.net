@@ -4,6 +4,41 @@
   "description": "The global apex body for cooperatives, founded in 1895 and headquartered in Brussels — one of the oldest non-governmental organizations in the world, representing an estimated 3 million cooperatives and 1 billion co-op members. Its members are more than 330 national and international cooperative organizations from 106 countries, across agriculture, banking, consumer, fisheries, health, housing, insurance, and industry and services. It is the guardian of the Statement on the Cooperative Identity — the definition, 10 values, and 7 principles all cooperatives share — and works through four regional offices (Africa, the Americas, Asia-Pacific, Europe), eight global sectoral organizations (Cooperative Housing International among them), and committees and networks on gender, research, law, youth, and development. Its 2026 Global Conference in Panama City drew more than 1,100 people from 80 countries and adopted a 2026-2030 strategy for the movement.",
   "url": "https://www.ica.coop/en",
   "tags": ["cooperative-business", "membership-network", "advocacy"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/icacoop.bsky.social"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/icacoop"
+    },
+    {
+      "platform": "LINKEDIN",
+      "url": "https://www.linkedin.com/company/international-co-operative-alliance"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/channel/UCcPSQvN3ZR0POuFe0MvspyA"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/icacoops"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/icacoop.bsky.social",
+        "sampled": 100,
+        "onTopic": 77,
+        "from": "2026-07-21",
+        "to": "2026-12-07"
+      }
+    ]
+  },
   "memberCount": 330,
   "sourceType": "AI_GENERATED",
   "geoScope": "INTERNATIONAL",

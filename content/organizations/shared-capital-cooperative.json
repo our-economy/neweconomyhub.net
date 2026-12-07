@@ -4,6 +4,29 @@
   "description": "A national Community Development Financial Institution (CDFI) loan fund that lends to cooperative businesses and housing co-ops across the US — and is itself a cooperative, owned and governed by the co-ops that borrow from and invest in it. Founded in 1978 by Twin Cities co-op leaders who pooled spare cash into a revolving loan fund because banks wouldn't lend to co-ops; headquartered in Minneapolis-St. Paul. It counts 330 member cooperatives in 35 states and DC, plus individual members (any co-op, group forming one, or individual can join; individuals buy a $100 equity share). Since 1978 it has made over 1,000 loans totaling more than $80 million; in 2025 the fund reached $24.7 million and closed 25 loans worth $6.5 million, 88% of them to co-ops of people of color, low-income, women, and LGBTQ communities. Also runs an Heirs' Property Relending Program and takes investment from social investors.",
   "url": "https://sharedcapital.coop/",
   "tags": ["financial-services", "community-investment", "cooperative-business"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/sharedcapitalco-op.bsky.social"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/shared_capital_cooperative"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/sharedcapitalco-op.bsky.social",
+        "sampled": 100,
+        "onTopic": 93,
+        "from": "2025-06-30",
+        "to": "2026-11-25"
+      }
+    ]
+  },
   "memberCount": 330,
   "sourceType": "AI_GENERATED",
   "geoScope": "US",

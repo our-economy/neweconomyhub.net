@@ -1,0 +1,32 @@
+{
+  "slug": "eric-sandelands",
+  "name": "Eric Sandelands",
+  "description": "Social value and community development: community ownership, regeneration and how places recover",
+  "tags": [
+    "community",
+    "community-wealth-building"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "links": [
+    {
+      "platform": "SUBSTACK",
+      "url": "https://ericsandelands.substack.com",
+      "label": "Creating Communities"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "SUBSTACK",
+        "url": "https://ericsandelands.substack.com",
+        "sampled": 20,
+        "onTopic": 5,
+        "from": "2026-10-24",
+        "to": "2026-12-06"
+      }
+    ]
+  },
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

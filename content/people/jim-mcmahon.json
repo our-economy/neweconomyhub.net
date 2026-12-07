@@ -1,0 +1,39 @@
+{
+  "slug": "jim-mcmahon",
+  "name": "Jim McMahon",
+  "description": "UK co-op politics from the chair of the Co-operative Party",
+  "tags": [
+    "public-policy",
+    "cooperative-business"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "organizationSlugs": [
+    "co-operative-party"
+  ],
+  "affiliations": [
+    "UK Parliament"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/jimmcmahon.co.uk"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/jimmcmahon.co.uk",
+        "sampled": 100,
+        "onTopic": 52,
+        "from": "2026-07-23",
+        "to": "2026-12-07"
+      }
+    ]
+  },
+  "note": "About half his posts are about his constituency and his ministry.",
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

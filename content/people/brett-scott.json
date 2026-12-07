@@ -30,6 +30,27 @@
       "url": "https://x.com/Suitpossum"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/brettscott.bsky.social",
+        "sampled": 100,
+        "onTopic": 0,
+        "from": "2025-04-09",
+        "to": "2026-11-25"
+      },
+      {
+        "platform": "NEWSLETTER",
+        "url": "https://www.asomo.co",
+        "sampled": 20,
+        "onTopic": 0,
+        "from": "2026-03-14",
+        "to": "2026-11-25"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

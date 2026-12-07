@@ -21,6 +21,19 @@
       "url": "https://x.com/deanspade"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/deanspade.bsky.social",
+        "sampled": 100,
+        "onTopic": 11,
+        "from": "2025-07-18",
+        "to": "2026-12-01"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

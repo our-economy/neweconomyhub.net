@@ -21,6 +21,27 @@
       "url": "https://x.com/graceblakeley"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/graceblakeley.substack.com",
+        "sampled": 100,
+        "onTopic": 2,
+        "from": "2026-10-13",
+        "to": "2026-12-05"
+      },
+      {
+        "platform": "SUBSTACK",
+        "url": "https://graceblakeley.substack.com",
+        "sampled": 20,
+        "onTopic": 0,
+        "from": "2026-10-23",
+        "to": "2026-12-05"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

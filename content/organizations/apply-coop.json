@@ -4,6 +4,37 @@
   "description": "A free, bilingual (English/Spanish) directory of values-driven workplaces for job seekers, built by Limeleaf Worker Collective, a worker co-op. It began in 2025 as a job board for co-ops only and has since become a directory of employers, each with a profile linking to its own site. When checked it listed 70 cooperatives (worker co-ops such as Equal Exchange, Igalia, Gimme! Coffee, and GEO, plus credit unions and electric co-ops), along with 31 nonprofits and 6 public benefit corporations, so it is not limited to co-ops. Anyone can suggest a workplace to add. It says it doesn't track users or keep personal data, and it is free for job seekers.",
   "url": "https://apply.coop/",
   "tags": ["worker-cooperatives", "jobs", "directory"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/apply.coop"
+    },
+    {
+      "platform": "MASTODON",
+      "url": "https://social.coop/@applycoop"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/apply.coop",
+        "sampled": 93,
+        "onTopic": 91,
+        "from": "2025-06-02",
+        "to": "2025-12-19"
+      },
+      {
+        "platform": "MASTODON",
+        "url": "https://social.coop/@applycoop",
+        "sampled": 80,
+        "onTopic": 76,
+        "from": "2025-06-13",
+        "to": "2025-11-03"
+      }
+    ]
+  },
   "sourceType": "AI_GENERATED",
   "geoScope": "US",
   "research": {

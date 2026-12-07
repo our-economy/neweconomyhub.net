@@ -4,6 +4,12 @@
   "description": "A movement hub for the solidarity economy in New Orleans, centering Black, Brown, and Indigenous New Orleanians. It began in 2019 as a group bringing together local projects, mutual aid efforts, businesses, and co-ops, and grew during the pandemic's mutual aid work; it is run by a steering committee of part-time organizers and contractors. Programs: free technical assistance and incubation for solidarity economy projects and worker co-ops led by Black and Indigenous New Orleanians (fee-for-service for others); a community loan fund, run with Seed Commons, that makes non-extractive loans to Black worker-owned co-ops, repaid only once the business can afford it; the Black Liberation Co-op Academy, a free 10-session program with a $600 completion stipend (applications currently closed); Cooperation Gumbo, a storytelling and oral-history project on Black and Indigenous cooperation in the city; and a resource library. Its homepage carries a filterable directory of about 18 co-ops and allied groups in its ecosystem, including Pagoda Cafe, Birthmark Doula Collective, BanchaLenguas, Civic Studio, Mycelium Tech Co-op, Ujima Childcare Co-op, and VEGGI Farmers Cooperative, and groups can ask to be added.",
   "url": "https://www.coopnola.org/",
   "tags": ["solidarity-economy", "worker-cooperatives", "cooperative-development", "community-investment", "bipoc-led", "directory"],
+  "links": [
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/coopneworleans"
+    }
+  ],
   "sourceType": "AI_GENERATED",
   "geoScope": "US",
   "research": {

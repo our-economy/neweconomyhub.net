@@ -1,0 +1,35 @@
+{
+  "slug": "ludovica-rogers",
+  "name": "Ludovica Rogers",
+  "description": "Starting and growing co-ops in the UK, plus the commons, co-op tech and finance",
+  "tags": [
+    "cooperative-development",
+    "commons"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "organizationSlugs": [
+    "co-operatives-uk"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/vicarogers.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/vicarogers.bsky.social",
+        "sampled": 100,
+        "onTopic": 35,
+        "from": "2025-04-26",
+        "to": "2026-10-07"
+      }
+    ]
+  },
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

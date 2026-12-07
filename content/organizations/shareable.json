@@ -1,0 +1,32 @@
+{
+  "slug": "shareable",
+  "name": "Shareable",
+  "description": "A nonprofit news and organizing outlet, founded in 2009, covering the commons, co-ops, mutual aid and the sharing economy, with articles, a podcast, and projects such as the Sharing Cities Network.",
+  "url": "https://www.shareable.net/",
+  "tags": ["media", "commons", "mutual-aid"],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/share-able.bsky.social"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@ShareableNet"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/share-able.bsky.social",
+        "sampled": 100,
+        "onTopic": 28,
+        "from": "2025-10-20",
+        "to": "2026-12-03"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "INTERNATIONAL"
+}

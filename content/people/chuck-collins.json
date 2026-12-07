@@ -34,6 +34,27 @@
       "url": "https://x.com/Chuck99to1"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/chuck77.bsky.social",
+        "sampled": 94,
+        "onTopic": 0,
+        "from": "2024-04-10",
+        "to": "2026-12-02"
+      },
+      {
+        "platform": "SUBSTACK",
+        "url": "https://chuckcollinswrites.substack.com",
+        "sampled": 19,
+        "onTopic": 0,
+        "from": "2024-06-05",
+        "to": "2026-11-17"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

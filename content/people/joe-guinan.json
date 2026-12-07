@@ -24,6 +24,19 @@
       "url": "https://x.com/joecguinan"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/joecguinan.bsky.social",
+        "sampled": 70,
+        "onTopic": 13,
+        "from": "2023-09-21",
+        "to": "2026-01-11"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

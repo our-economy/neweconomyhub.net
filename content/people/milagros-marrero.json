@@ -1,0 +1,37 @@
+{
+  "slug": "milagros-marrero",
+  "name": "Milagros Marrero",
+  "description": "Co-ops and the solidarity economy in Puerto Rico",
+  "tags": [
+    "solidarity-economy",
+    "worker-cooperatives",
+    "spanish-language"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "PR",
+  "affiliations": [
+    "TRADUCOOP"
+  ],
+  "links": [
+    {
+      "platform": "MASTODON",
+      "url": "https://mar.archipielago.uno/@Milagros"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "MASTODON",
+        "url": "https://mar.archipielago.uno/@Milagros",
+        "sampled": 18,
+        "onTopic": 9,
+        "from": "2026-07-21",
+        "to": "2026-10-22"
+      }
+    ]
+  },
+  "note": "Small account; posts in Spanish and English.",
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

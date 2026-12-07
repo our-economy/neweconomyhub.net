@@ -4,6 +4,16 @@
   "description": "A US-based 501(c)(3), incorporated in 1986, that serves the intentional communities movement — ecovillages, cohousing, and other shared-living communities — as a resource hub, publisher, network builder, and fiscal sponsor. It runs the ic.org directory where communities worldwide list themselves (self-submitted listings, which this site doesn't mirror), a Needs & Offers board for openings and housing, the Communities bookstore, podcasts, and CommUniversity: online courses, webinars, and virtual tours of real communities, many free or pay-what-you-can. Its stated mission is social, ecological, and economic justice and resiliency through cooperative culture and intentional communities. Its team works remotely around the world, and in 2026 it launched a shared website and directory with the Global Ecovillage Network.",
   "url": "https://www.ic.org/",
   "tags": ["intentional-communities", "cooperative-housing", "education", "membership-network"],
+  "links": [
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/channel/UC_bjpd6qhVcA1SuuF8pLRIg"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/fic.intentional.community"
+    }
+  ],
   "sourceType": "AI_GENERATED",
   "geoScope": "INTERNATIONAL",
   "research": {

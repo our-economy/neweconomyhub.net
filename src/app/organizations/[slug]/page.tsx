@@ -7,7 +7,9 @@ import {
   geoLabel,
   NewTabHint,
 } from "@/components/ContentMeta";
+import { ChannelLinks, PostingCheckLine } from "@/components/Channels";
 import { PastEventList } from "@/components/PastEventList";
+import { postsAboutTheMovement } from "@/lib/posting";
 import {
   getForums,
   getOrganizationBySlug,
@@ -166,6 +168,21 @@ export default async function OrganizationDetailPage({
 
       <TagList tags={org.tags} />
       <ProvenanceNote sourceType={org.sourceType} />
+
+      {org.links && org.links.length > 0 && (
+        <section className="mt-10">
+          <h2 className="text-sm font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
+            Follow
+          </h2>
+          <ChannelLinks links={org.links} name={org.name} />
+          <PostingCheckLine links={org.links} postingCheck={org.postingCheck} />
+          {postsAboutTheMovement(org) && (
+            <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">
+              Listed on <Link href={`/people#org-${org.slug}`} className="underline">Who to follow</Link>.
+            </p>
+          )}
+        </section>
+      )}
 
       {upcomingEvents.length > 0 && (
         <section className="mt-10">

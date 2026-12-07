@@ -1,0 +1,36 @@
+{
+  "slug": "tom-chance",
+  "name": "Tom Chance",
+  "description": "Community land trusts and community-led housing in the UK: new CLTs, share offers, land policy",
+  "tags": [
+    "community-land-trust",
+    "land-access",
+    "community"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "affiliations": [
+    "Community Land Trust Network"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/tomchance.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/tomchance.bsky.social",
+        "sampled": 100,
+        "onTopic": 35,
+        "from": "2025-07-22",
+        "to": "2026-11-26"
+      }
+    ]
+  },
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

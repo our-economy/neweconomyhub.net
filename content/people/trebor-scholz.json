@@ -32,6 +32,19 @@
       "label": "Platform Cooperativism Consortium"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/trebors2025.bsky.social",
+        "sampled": 100,
+        "onTopic": 44,
+        "from": "2024-11-12",
+        "to": "2026-05-13"
+      }
+    ]
+  },
   "checkedAt": "2026-12-05",
   "sourceType": "AI_GENERATED"
 }

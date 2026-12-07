@@ -254,6 +254,28 @@ in [`../docs/DATA_MODEL.md`](../docs/DATA_MODEL.md).
   `organizationSlugs` if the org has a record, otherwise in `affiliations`.
 - **No ranking.** Keep the description to what the person writes or talks
   about, and why that's worth reading.
+- **Measure, then read.** After adding or changing links, run
+  `npm run measure:posting -- <slug>` to write `postingCheck`. The page
+  places the person from those numbers. The count is a keyword match, so
+  read a sample of the posts of anyone you add: a newsletter with "Commons"
+  in its name, or a blog stuffed with keywords, can pass without being
+  about the movement.
+- **Look for new people where the movement posts**, not among names you
+  already know: accounts several solidarity-economy organizations follow
+  on Bluesky, frequent posters under co-op hashtags on Mastodon (social.coop,
+  mastodon.economiasocial.org, mastodon.scop.coop), Substack's search.
+
+## Organization accounts
+
+Organizations can have `links` too, under the same rules as people: confirm
+each account (the organization's own site links it, the handle is its
+domain, or the bio names it), then run `npm run measure:posting -- <slug>`.
+Leave `links` out entirely if nobody has looked; an empty list is not
+needed. Put `links` right after `tags`. When you add an organization that a
+person's `affiliations` names, move that name to the person's
+`organizationSlugs`. An organization added only for its accounts still
+needs a research pass for events and forums (RESEARCH.md); until it has one,
+say so in the PR and add it to docs/TODO.md.
 
 ## Sourcing, for the human reviewer's sake
 

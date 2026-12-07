@@ -1,0 +1,32 @@
+{
+  "slug": "grassroots-economic-organizing",
+  "name": "Grassroots Economic Organizing (GEO)",
+  "description": "A media collective, running since the 1990s, that publishes articles, interviews and videos about worker co-ops and the solidarity economy, in the US and internationally: profiles of individual co-ops, movement news, and analysis. It also sends an email newsletter.",
+  "url": "https://geo.coop/",
+  "tags": ["media", "worker-cooperatives", "solidarity-economy"],
+  "links": [
+    {
+      "platform": "MASTODON",
+      "url": "https://social.coop/@GEO_Collective"
+    },
+    {
+      "platform": "YOUTUBE",
+      "url": "https://www.youtube.com/@GEO_Collective"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "MASTODON",
+        "url": "https://social.coop/@GEO_Collective",
+        "sampled": 80,
+        "onTopic": 74,
+        "from": "2026-06-26",
+        "to": "2026-12-04"
+      }
+    ]
+  },
+  "sourceType": "AI_GENERATED",
+  "geoScope": "INTERNATIONAL"
+}

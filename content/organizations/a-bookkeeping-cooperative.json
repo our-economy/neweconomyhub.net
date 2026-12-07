@@ -4,6 +4,16 @@
   "description": "A worker-owned union cooperative, based in Brooklyn, NY, providing bookkeeping, financial consulting, and financial education to social justice organizations, cooperatives, nonprofits, and individuals working toward economic justice. Offers bilingual (English/Spanish) services and sliding-scale \"Solidarity Rates\" to keep services accessible, plus workshops on budgeting, accounting fundamentals, and cooperative-specific topics like patronage systems. A New Economy Coalition member organization.",
   "url": "https://bookkeeping.coop/",
   "tags": ["solidarity-economy", "worker-cooperatives", "cooperative-business", "financial-services"],
+  "links": [
+    {
+      "platform": "X",
+      "url": "https://x.com/bookkeepingcoop"
+    },
+    {
+      "platform": "INSTAGRAM",
+      "url": "https://www.instagram.com/abookkeepingcooperative"
+    }
+  ],
   "sourceType": "AI_GENERATED",
   "geoScope": "US",
   "research": {

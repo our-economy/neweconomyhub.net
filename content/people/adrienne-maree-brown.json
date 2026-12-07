@@ -20,6 +20,19 @@
       "url": "https://adriennemareebrown.net/"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/adriennemareebrown.bsky.social",
+        "sampled": 100,
+        "onTopic": 0,
+        "from": "2025-01-24",
+        "to": "2026-04-09"
+      }
+    ]
+  },
   "checkedAt": "2026-12-03",
   "sourceType": "AI_GENERATED"
 }

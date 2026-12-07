@@ -4,6 +4,80 @@ Short log of architectural calls and the reasoning behind them, so later
 readers (human or agent) don't relitigate settled questions without the
 context that settled them. Newest first.
 
+## 2026-12-07: Organizations get `links` too, and share one "Who to follow" page with people
+
+**Decision**: `Organization` takes the same optional `links` and
+`postingCheck` as `Person` (`ChannelLink`, formerly `PersonLink`).
+`npm run measure:posting` measures both, against the same bar. `/people` is
+now "Who to follow", with its own item in the site menu, and lists the
+organizations and publications that meet the bar in a section of their own,
+between the people who post about the movement and those who rarely do.
+Every organization with links shows them under "Follow" on its own page,
+measured or not.
+
+**Why**: Measuring for the people rebuild showed organizations post about
+the movement far more than individuals: co-op news outlets, federations and
+research centres sat at 50-100% on topic where most people sat under 10%.
+For someone who wants the movement's news every week, they are the best
+feeds, and a separate "sources" type would have duplicated what
+`Organization` already holds (name, description, site, tags, geography).
+One page with one bar keeps the answer to "who should I follow?" in one
+place; the menu item makes it findable, where before `/people` was linked
+only from the home page.
+
+**What was added**: Accounts for 22 existing organizations, each confirmed
+the way people's are (the org's own site links it, the handle is its
+domain, or the bio names it). 14 new organization records for publications
+and movement bodies found by measuring (Co-op News, GEO, Cooperatives
+Europe, Co-operatives UK, the Co-operative Party, RIPESS, and others).
+Those 14 have no `research` block yet: nobody has checked them for events
+or forums (docs/TODO.md). People whose `affiliations` named one of them
+now point at it through `organizationSlugs`.
+
+**Topic match**: The keyword list gained camel-case hashtags
+(#SocialSolidarityEconomy, #WorkerCoops, #MutualAid), which the
+word-boundary patterns missed. No person's placement changed when everyone
+was re-measured with it; RIPESS went from 22% to 61% and Cooperation
+Jackson, whose mutual-aid posts are all hashtags, from 5% to 22%.
+
+## 2026-12-07: People are listed by what they post, measured, not by reputation
+
+**Decision**: `/people` leads with "Posts about the movement": people whose
+recent posts are measurably about co-ops, the solidarity and social economy,
+the commons, mutual aid and community ownership. `npm run measure:posting`
+(`scripts/measure-posting.mjs`) reads each person's recent posts on Bluesky,
+Mastodon and their newsletter feed, counts the ones that match a topic
+keyword list, and writes the counts to the record's `postingCheck`. A person
+is in the first section if any one platform shows at least 20% of recent
+posts on topic, at least one such post a month, and a post in the last 90
+days (`src/lib/posting.ts`). Everyone else who is living goes under "Known
+for this work, rarely post about it".
+
+**Why**: The first list was built from names well known in or near the
+movement, and the checks confirmed that accounts were theirs and recently
+active, never what they posted. The maintainer sampled about 20 accounts
+and found little about the movement. Measuring confirmed it: of the 43
+people with Bluesky accounts, 34 were at or under 10% on topic and 15 at
+0%. The people who do post about the movement were mostly not on the list.
+They were found by starting from the movement instead: accounts followed by
+several solidarity-economy organizations on Bluesky, frequent posters under
+co-op hashtags on Mastodon, and Substack's profile search. 20 of them were
+added; 3 people from the original list also pass.
+
+**What can't be measured**: X, LinkedIn and Threads can't be read without
+an account or a paid or approved API, so links there are shown but never
+count towards the bar. A person with only those links is "not measured".
+
+**Limits**: The keyword match is crude. It misses a post that only names a
+particular co-op, and it matches a passing mention, so candidates near the
+line were read by hand before being added. Six hand-checked candidates were
+dropped as false positives (a link-farm blog, a self-promoting author,
+newsletters with "Commons" in a section name, a fundraising feed), and one
+for an unconfirmable identity. The topics deliberately leave out degrowth
+and macroeconomics: the page is for news of the movement, not commentary on
+the economy. Organizations and publications post far more about the
+movement than individuals do; they were added the same day (next entry up).
+
 ## 2026-12-04: People are a content type; their tags are topics, organizations are relations
 
 **Decision**: `content/people/` holds one record per person worth following

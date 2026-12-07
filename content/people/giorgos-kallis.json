@@ -25,6 +25,27 @@
       "url": "https://x.com/g_kallis"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/giorgoskallis.bsky.social",
+        "sampled": 59,
+        "onTopic": 0,
+        "from": "2025-01-24",
+        "to": "2026-11-23"
+      },
+      {
+        "platform": "SUBSTACK",
+        "url": "https://gkallis.substack.com",
+        "sampled": 3,
+        "onTopic": 0,
+        "from": "2026-11-09",
+        "to": "2026-11-27"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }
