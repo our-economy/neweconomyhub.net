@@ -254,6 +254,16 @@ in [`../docs/DATA_MODEL.md`](../docs/DATA_MODEL.md).
   `organizationSlugs` if the org has a record, otherwise in `affiliations`.
 - **No ranking.** Keep the description to what the person writes or talks
   about, and why that's worth reading.
+- **Measure, then read.** After adding or changing links, run
+  `npm run measure:people -- <slug>` to write `postingCheck`. The page
+  places the person from those numbers. The count is a keyword match, so
+  read a sample of the posts of anyone you add: a newsletter with "Commons"
+  in its name, or a blog stuffed with keywords, can pass without being
+  about the movement.
+- **Look for new people where the movement posts**, not among names you
+  already know: accounts several solidarity-economy organizations follow
+  on Bluesky, frequent posters under co-op hashtags on Mastodon (social.coop,
+  mastodon.economiasocial.org, mastodon.scop.coop), Substack's search.
 
 ## Sourcing, for the human reviewer's sake
 
