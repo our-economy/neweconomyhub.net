@@ -4,6 +4,56 @@ Short log of architectural calls and the reasoning behind them, so later
 readers (human or agent) don't relitigate settled questions without the
 context that settled them. Newest first.
 
+## 2026-12-04: Comments on organization pages, hosted by EchoThread
+
+**Decision**: Each organization detail page (`/organizations/[slug]`) ends
+with a comment thread from EchoThread, a hosted comment service, loaded by
+`src/components/EchoThread.tsx`. Only org pages get one for now. List pages
+(`/events`, `/forums`, `/map`, home) don't, and neither do single events or
+forums, which have no pages of their own. Blog posts are the next candidate
+once there are any.
+
+**Why**: Most records are `AI_GENERATED`, and the site makes no claim that
+anyone checked them (see "Remove the `verified` flag" below). Comments are
+how someone who went to an org's meeting, or knows its Discord went quiet,
+can tell the next reader, which is the ground truth a research pass can't
+get. An org page is one subject with a stable slug, so it maps cleanly to
+one thread. A list page's thread would be about everything on it at once.
+
+This goes against the calendar decision below, which turned down a
+third-party widget because it adds a client-side script and depends on an
+outside service. The difference is that a build step can't do comments: a
+static site has nowhere to store what readers write. EchoThread was picked
+because it needs no backend of ours, sets no cookies, and runs no analytics
+or ads (its docs say so; we haven't audited it). That keeps this a static
+site.
+
+Details that matter if you touch it:
+
+- **Thread IDs are `organization:<slug>`, and the page URL is always the
+  `neweconomyhub.net` one.** EchoThread defaults both to the browser URL,
+  which would give every PR preview its own thread and orphan the comments
+  if a route ever moved. Renaming an org's slug starts a new, empty thread.
+- **The API key is committed on purpose.** EchoThread's embed key is public:
+  it sits in the page HTML and works only on the domains allowed in the
+  EchoThread dashboard (plus localhost). It's a different credential from
+  the personal API tokens for EchoThread's API, which are secret and don't
+  belong in this repo.
+- **There's no documented init or reset call**, so the component loads
+  `widget.js` after its container mounts and is keyed by slug. Moving
+  between org pages client-side remounts it with the new thread. This was
+  checked in a browser, not taken from the docs.
+
+**What it gives up**: Comments live in EchoThread, not in git, so they
+aren't reviewed by PR the way everything else here is. A comment that
+corrects a record changes nothing on its own: someone still has to open a
+PR. (EchoThread has an API and webhooks, so an agent could later read new
+comments and propose those PRs.) Moderation happens in EchoThread's
+dashboard, by whoever has access to it. Sign-in for commenters is
+EchoThread's, so "user accounts" in the out-of-scope list below still means
+accounts on this site. Readers' browsers talk to `cdn.echothread.io` and
+`api.echothread.io`, and to KLIPY if they use the GIF picker.
+
 ## 2026-12-04: People are a content type; their tags are topics, organizations are relations
 
 **Decision**: `content/people/` holds one record per person worth following

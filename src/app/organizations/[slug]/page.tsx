@@ -7,7 +7,9 @@ import {
   geoLabel,
   NewTabHint,
 } from "@/components/ContentMeta";
+import { EchoThread } from "@/components/EchoThread";
 import { PastEventList } from "@/components/PastEventList";
+import { SITE_URL } from "@/lib/calendar";
 import {
   getForums,
   getOrganizationBySlug,
@@ -272,6 +274,25 @@ export default async function OrganizationDetailPage({
       )}
 
       {org.research && <ResearchCheck research={org.research} />}
+
+      <section className="mt-10">
+        <h2 className="text-sm font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
+          Comments
+        </h2>
+        <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+          Been to one of their events, or know something this page gets wrong or
+          leaves out? Say so here — it helps the next person decide where to show
+          up.
+        </p>
+        <div className="mt-4">
+          <EchoThread
+            key={org.slug}
+            threadId={`organization:${org.slug}`}
+            title={org.name}
+            url={`${SITE_URL}/organizations/${org.slug}`}
+          />
+        </div>
+      </section>
     </div>
   );
 }
