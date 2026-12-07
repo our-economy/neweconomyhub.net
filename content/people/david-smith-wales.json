@@ -1,0 +1,37 @@
+{
+  "slug": "david-smith-wales",
+  "name": "David Smith",
+  "description": "Co-operative organising and policy in Wales",
+  "tags": [
+    "cooperative-development",
+    "public-policy"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "affiliations": [
+    "Co-op Wales",
+    "former Co-op Group board member"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/dsmithwales.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/dsmithwales.bsky.social",
+        "sampled": 100,
+        "onTopic": 22,
+        "from": "2025-11-05",
+        "to": "2026-10-21"
+      }
+    ]
+  },
+  "note": "Also posts often about the NHS and health politics.",
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

@@ -34,6 +34,19 @@
       "url": "https://www.youtube.com/@robhopkins3154"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/robintransition.bsky.social",
+        "sampled": 70,
+        "onTopic": 0,
+        "from": "2025-01-15",
+        "to": "2026-02-15"
+      }
+    ]
+  },
   "note": "Substack quiet since 2026-03.",
   "checkedAt": "2026-12-05",
   "sourceType": "AI_GENERATED"

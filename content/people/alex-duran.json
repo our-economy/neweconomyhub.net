@@ -1,0 +1,38 @@
+{
+  "slug": "alex-duran",
+  "name": "Àlex Duran",
+  "description": "Co-ops and the social and solidarity economy in Mallorca: community energy, car-sharing, ethical finance, fair trade",
+  "tags": [
+    "solidarity-economy",
+    "cooperative-development",
+    "climate"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "ES",
+  "affiliations": [
+    "Som Energia Mallorca",
+    "Ecotxe"
+  ],
+  "links": [
+    {
+      "platform": "MASTODON",
+      "url": "https://mastodon.economiasocial.org/@alexduran"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "MASTODON",
+        "url": "https://mastodon.economiasocial.org/@alexduran",
+        "sampled": 80,
+        "onTopic": 44,
+        "from": "2026-10-19",
+        "to": "2026-12-06"
+      }
+    ]
+  },
+  "note": "Posts in Catalan.",
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

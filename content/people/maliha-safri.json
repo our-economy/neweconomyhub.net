@@ -24,6 +24,19 @@
       "url": "https://x.com/MalihaSaf"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/msafri.bsky.social",
+        "sampled": 100,
+        "onTopic": 6,
+        "from": "2025-04-28",
+        "to": "2026-11-04"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

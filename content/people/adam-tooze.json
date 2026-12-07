@@ -25,6 +25,27 @@
       "url": "https://x.com/adam_tooze"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/adamtooze.bsky.social",
+        "sampled": 100,
+        "onTopic": 0,
+        "from": "2025-05-24",
+        "to": "2026-02-19"
+      },
+      {
+        "platform": "SUBSTACK",
+        "url": "https://adamtooze.substack.com",
+        "sampled": 20,
+        "onTopic": 0,
+        "from": "2026-11-20",
+        "to": "2026-12-07"
+      }
+    ]
+  },
   "note": "Bluesky quiet since 2026-02.",
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"

@@ -29,6 +29,19 @@
       "url": "https://www.edgarvillanueva.com/"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/villanuevaedgar.bsky.social",
+        "sampled": 18,
+        "onTopic": 0,
+        "from": "2024-11-19",
+        "to": "2025-03-13"
+      }
+    ]
+  },
   "note": "Bluesky quiet since 2025-03.",
   "checkedAt": "2026-12-03",
   "sourceType": "AI_GENERATED"

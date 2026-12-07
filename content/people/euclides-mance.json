@@ -17,6 +17,19 @@
       "url": "https://www.youtube.com/@euclidesmance9560"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/euclidesmance.bsky.social",
+        "sampled": 15,
+        "onTopic": 1,
+        "from": "2024-04-11",
+        "to": "2026-10-10"
+      }
+    ]
+  },
   "note": "Bluesky is a probable match: the bio says only \"Filósofo\". Writes in Portuguese.",
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"

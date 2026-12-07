@@ -30,6 +30,27 @@
       "url": "https://x.com/SheilaRFoster"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/sheilarose.bsky.social",
+        "sampled": 100,
+        "onTopic": 2,
+        "from": "2025-09-19",
+        "to": "2026-12-02"
+      },
+      {
+        "platform": "SUBSTACK",
+        "url": "https://groundtruthdispatches.substack.com",
+        "sampled": 6,
+        "onTopic": 0,
+        "from": "2026-05-02",
+        "to": "2026-11-07"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

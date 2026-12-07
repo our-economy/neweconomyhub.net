@@ -30,6 +30,27 @@
       "url": "https://x.com/profwolff"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/profwolff.bsky.social",
+        "sampled": 100,
+        "onTopic": 1,
+        "from": "2026-09-07",
+        "to": "2026-12-07"
+      },
+      {
+        "platform": "SUBSTACK",
+        "url": "https://democracyatwork.substack.com",
+        "sampled": 20,
+        "onTopic": 0,
+        "from": "2026-11-16",
+        "to": "2026-12-02"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

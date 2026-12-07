@@ -53,6 +53,12 @@ function run() {
   return { code: r.status, out: r.stdout + r.stderr };
 }
 
+// A well-formed measurement of the person's first link; `over` breaks one field.
+const postingCheck = (person, over = {}) => ({
+  checkedAt: "2026-12-01",
+  results: [{ platform: "BLUESKY", url: person.links[0].url, sampled: 100, onTopic: 30, from: "2026-08-01", to: "2026-11-30", ...over }],
+});
+
 const mutate = (target, change) => () => {
   const record = read(...target);
   change(record);
@@ -143,8 +149,16 @@ const cases = [
   ["person with an orphaned organizationSlugs", mutate(PERSON, (p) => { p.organizationSlugs = ["prime-economics"]; }), 1, "not an organization"],
   ["person checkedAt in the future", mutate(PERSON, (p) => { p.checkedAt = "2099-01-01"; }), 1, "in the future"],
   ["person with stale links warns", mutate(PERSON, (p) => { p.checkedAt = "2020-01-01"; }), 0, "re-check them"],
-  ["person with no channels found passes", mutate(PERSON, (p) => { p.links = []; }), 0, null],
+  ["person with no channels found passes", mutate(PERSON, (p) => { p.links = []; delete p.postingCheck; }), 0, null],
+  ["postingCheck left behind when its link is removed", mutate(PERSON, (p) => { p.links = []; }), 1, "isn't one of this person's links"],
   ["person tag drifting from an org tag", mutate(PERSON, (p) => { p.tags = ["worker-cooperative"]; }), 0, "near-duplicate"],
+  ["person with a valid postingCheck passes", mutate(PERSON, (p) => { p.postingCheck = postingCheck(p); }), 0, null],
+  ["postingCheck for a link the person doesn't have", mutate(PERSON, (p) => { p.postingCheck = postingCheck(p, { url: "https://bsky.app/profile/someone-else.bsky.social" }); }), 1, "isn't one of this person's links"],
+  ["postingCheck with more on-topic posts than sampled", mutate(PERSON, (p) => { p.postingCheck = postingCheck(p, { onTopic: 120 }); }), 1, "more than `sampled`"],
+  ["postingCheck on an unmeasurable platform", mutate(PERSON, (p) => { p.postingCheck = postingCheck(p, { platform: "LINKEDIN" }); }), 1, "platform must be one of"],
+  ["postingCheck with dates out of order", mutate(PERSON, (p) => { p.postingCheck = postingCheck(p, { from: "2026-11-01", to: "2026-10-01" }); }), 1, "from is after .to"],
+  ["postingCheck with no results", mutate(PERSON, (p) => { p.postingCheck = { checkedAt: "2026-12-01", results: [] }; }), 1, "remove `postingCheck`"],
+  ["postingCheck on a deceased person", mutate(PERSON, (p) => { p.deceased = true; p.postingCheck = postingCheck(p); }), 1, "nothing to follow"],
 
   // DATA_MODEL.md: an AI episode must never ship without a disclosure.
   ["AI podcast episode with no disclosure", () => writeRaw("content/podcast/ep1.json", JSON.stringify({

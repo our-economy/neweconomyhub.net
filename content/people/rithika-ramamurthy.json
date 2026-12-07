@@ -23,6 +23,19 @@
       "url": "https://x.com/rithika_ram"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/rithikaram.bsky.social",
+        "sampled": 6,
+        "onTopic": 0,
+        "from": "2023-05-13",
+        "to": "2026-07-02"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }

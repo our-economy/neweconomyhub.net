@@ -1,0 +1,36 @@
+{
+  "slug": "rafael-grohmann",
+  "name": "Rafael Grohmann",
+  "description": "Worker-owned platforms, platform labor and digital solidarity economies, including in Brazil",
+  "tags": [
+    "platform-cooperatives",
+    "labor",
+    "research"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "affiliations": [
+    "University of Toronto",
+    "DigiLabour"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/grohmannrafael.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/grohmannrafael.bsky.social",
+        "sampled": 100,
+        "onTopic": 22,
+        "from": "2025-09-17",
+        "to": "2026-11-21"
+      }
+    ]
+  },
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

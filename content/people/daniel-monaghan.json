@@ -1,0 +1,35 @@
+{
+  "slug": "daniel-monaghan",
+  "name": "Daniel Monaghan",
+  "description": "UK co-op policy: the Co-operative Party's reports, campaigns and the movement's news from Westminster",
+  "tags": [
+    "public-policy",
+    "cooperative-business"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "GB",
+  "affiliations": [
+    "Co-operative Party"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/daniellmonaghan.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/daniellmonaghan.bsky.social",
+        "sampled": 100,
+        "onTopic": 66,
+        "from": "2025-09-26",
+        "to": "2026-11-25"
+      }
+    ]
+  },
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

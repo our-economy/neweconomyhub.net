@@ -27,7 +27,7 @@ const sections: {
     href: "/people",
     title: "People to follow",
     description:
-      "Writers, organizers, and researchers worth following, and where they publish.",
+      "People who regularly post about co-ops and the solidarity economy, and where to follow them.",
   },
   {
     href: "/blog",

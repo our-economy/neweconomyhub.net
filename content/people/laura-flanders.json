@@ -32,6 +32,35 @@
       "label": "Show on Bluesky"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/gritlaura.bsky.social",
+        "sampled": 100,
+        "onTopic": 0,
+        "from": "2025-11-14",
+        "to": "2026-11-29"
+      },
+      {
+        "platform": "SUBSTACK",
+        "url": "https://lauraflanders.substack.com",
+        "sampled": 20,
+        "onTopic": 2,
+        "from": "2026-08-07",
+        "to": "2026-12-07"
+      },
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/lauraflanders.org",
+        "sampled": 100,
+        "onTopic": 3,
+        "from": "2025-12-21",
+        "to": "2026-06-01"
+      }
+    ]
+  },
   "checkedAt": "2026-12-03",
   "sourceType": "AI_GENERATED"
 }

@@ -25,6 +25,19 @@
       "url": "https://www.youtube.com/@elias_crim"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "NEWSLETTER",
+        "url": "https://www.solidarityhall.org",
+        "sampled": 20,
+        "onTopic": 7,
+        "from": "2025-07-29",
+        "to": "2026-09-22"
+      }
+    ]
+  },
   "note": "YouTube quiet since 2024-12.",
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"

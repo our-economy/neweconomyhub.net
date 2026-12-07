@@ -261,6 +261,34 @@ export interface Person extends Provenance, Geography {
   deceased?: boolean;
   /** ISO date the links (and their activity) were last checked. */
   checkedAt: string;
+  /**
+   * What share of their recent posts is about the movement, per readable
+   * platform. Written by `npm run measure:people`, never by hand; whether
+   * someone counts as posting about the movement is derived from it in
+   * src/lib/people.ts. Absent when they have no readable platform (only X,
+   * LinkedIn, YouTube...), which the page says.
+   */
+  postingCheck?: PostingCheck;
+}
+
+/** The platforms whose posts can be read without logging in. */
+export type MeasuredPlatform = "BLUESKY" | "MASTODON" | "SUBSTACK" | "NEWSLETTER";
+
+export interface PostingCheck {
+  checkedAt: string;
+  results: PostingCheckResult[];
+}
+
+/** One measured link: of the `sampled` most recent posts, `onTopic` were about the movement. */
+export interface PostingCheckResult {
+  platform: MeasuredPlatform;
+  /** One of the person's `links`. */
+  url: string;
+  sampled: number;
+  onTopic: number;
+  /** Dates of the oldest and newest post in the sample. */
+  from: string;
+  to: string;
 }
 
 export interface BlogPost {

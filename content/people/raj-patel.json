@@ -32,6 +32,27 @@
       "url": "https://rajpatel.org/"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/rajpatel.org",
+        "sampled": 100,
+        "onTopic": 1,
+        "from": "2026-01-30",
+        "to": "2026-12-06"
+      },
+      {
+        "platform": "NEWSLETTER",
+        "url": "https://newsletter.rajpatel.org",
+        "sampled": 20,
+        "onTopic": 1,
+        "from": "2026-08-07",
+        "to": "2026-12-03"
+      }
+    ]
+  },
   "checkedAt": "2026-12-03",
   "sourceType": "AI_GENERATED"
 }

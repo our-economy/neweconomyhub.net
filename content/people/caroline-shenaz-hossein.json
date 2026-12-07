@@ -1,0 +1,36 @@
+{
+  "slug": "caroline-shenaz-hossein",
+  "name": "Caroline Shenaz Hossein",
+  "description": "The Black social economy and feminist economics: co-ops and mutual aid in the Caribbean and its diaspora",
+  "tags": [
+    "solidarity-economy",
+    "racial-economic-justice",
+    "research"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/carolinehossein.bsky.social"
+    },
+    {
+      "platform": "WEBSITE",
+      "url": "https://www.africanaeconomics.com"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/carolinehossein.bsky.social",
+        "sampled": 100,
+        "onTopic": 24,
+        "from": "2026-04-10",
+        "to": "2026-12-06"
+      }
+    ]
+  },
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

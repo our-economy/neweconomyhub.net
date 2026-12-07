@@ -1,0 +1,38 @@
+{
+  "slug": "giuseppe-guerini",
+  "name": "Giuseppe Guerini",
+  "description": "European co-op and social-economy policy, from the president of Cooperatives Europe",
+  "tags": [
+    "cooperative-business",
+    "public-policy",
+    "worker-cooperatives"
+  ],
+  "geoScope": "INTERNATIONAL",
+  "affiliations": [
+    "Cooperatives Europe",
+    "CECOP-CICOPA Europe",
+    "European Economic and Social Committee"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/giuseppeguerini.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/giuseppeguerini.bsky.social",
+        "sampled": 100,
+        "onTopic": 57,
+        "from": "2025-04-15",
+        "to": "2026-09-25"
+      }
+    ]
+  },
+  "note": "Posts in English and Italian; some posts are about Italian politics.",
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

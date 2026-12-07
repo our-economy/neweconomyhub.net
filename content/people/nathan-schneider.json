@@ -30,6 +30,27 @@
       "url": "https://nathanschneider.info/"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/ntnsndr.in",
+        "sampled": 100,
+        "onTopic": 40,
+        "from": "2026-07-30",
+        "to": "2026-12-07"
+      },
+      {
+        "platform": "MASTODON",
+        "url": "https://social.coop/@ntnsndr",
+        "sampled": 80,
+        "onTopic": 29,
+        "from": "2026-07-20",
+        "to": "2026-12-04"
+      }
+    ]
+  },
   "checkedAt": "2026-12-03",
   "sourceType": "AI_GENERATED"
 }

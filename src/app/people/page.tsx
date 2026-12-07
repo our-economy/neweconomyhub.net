@@ -17,9 +17,11 @@ export default function PeoplePage() {
         People to follow
       </h1>
       <p className="mt-4 text-zinc-600 dark:text-zinc-400">
-        Who to follow, read, and listen to in the solidarity economy and the
-        space around it. Unranked. Filter by topic, region, or the platform
-        you use.
+        People who post about co-ops and the solidarity economy often enough
+        to be worth following week to week, listed first, followed by
+        well-known names who mostly post about other things. Each person is
+        placed by measuring their recent posts, not by how well known they
+        are. Unranked. Filter by topic, region, or the platform you use.
       </p>
       {oldestCheck && (
         <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">

@@ -1,0 +1,36 @@
+{
+  "slug": "thomas-marois",
+  "name": "Thomas Marois",
+  "description": "Public banking: research on, and campaigns for, public banks that lend for social and climate goals",
+  "tags": [
+    "public-ownership",
+    "money-and-finance",
+    "research"
+  ],
+  "geoScope": "COUNTRY",
+  "countryCode": "CA",
+  "affiliations": [
+    "Public Banking Project, McMaster University"
+  ],
+  "links": [
+    {
+      "platform": "BLUESKY",
+      "url": "https://bsky.app/profile/thomasmarois.bsky.social"
+    }
+  ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/thomasmarois.bsky.social",
+        "sampled": 100,
+        "onTopic": 43,
+        "from": "2025-03-28",
+        "to": "2026-12-03"
+      }
+    ]
+  },
+  "checkedAt": "2026-12-07",
+  "sourceType": "AI_GENERATED"
+}

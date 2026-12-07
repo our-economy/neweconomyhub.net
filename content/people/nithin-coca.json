@@ -21,6 +21,27 @@
       "url": "https://social.coop/@ncoca"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/nithincoca.com",
+        "sampled": 100,
+        "onTopic": 2,
+        "from": "2026-06-22",
+        "to": "2026-12-07"
+      },
+      {
+        "platform": "MASTODON",
+        "url": "https://social.coop/@ncoca",
+        "sampled": 80,
+        "onTopic": 3,
+        "from": "2026-07-08",
+        "to": "2026-12-07"
+      }
+    ]
+  },
   "checkedAt": "2026-12-03",
   "sourceType": "AI_GENERATED"
 }

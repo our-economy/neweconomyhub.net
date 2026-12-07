@@ -13,6 +13,12 @@ import {
   geoLabel,
 } from "@/components/ContentMeta";
 import { useContentFilters } from "@/lib/useContentFilters";
+import {
+  MAX_DAYS_SINCE_LAST_POST,
+  MIN_ON_TOPIC_PER_MONTH,
+  MIN_ON_TOPIC_SHARE,
+  postsAboutTheMovement,
+} from "@/lib/people";
 import type {
   Organization,
   Person,
@@ -38,12 +44,51 @@ const platformName: Record<PersonLinkPlatform, string> = {
 // following, and are always shown on the card anyway.
 const FOLLOW_PLATFORMS: PersonLinkPlatform[] = [
   "BLUESKY",
-  "SUBSTACK",
-  "LINKEDIN",
-  "X",
   "MASTODON",
+  "SUBSTACK",
+  "X",
+  "LINKEDIN",
   "YOUTUBE",
 ];
+
+const DAY = 86_400_000;
+
+// The evidence behind the section a person is in: how many of their recent
+// posts were about the movement, per platform that could be read.
+function PostingCheckLine({ person }: { person: Person }) {
+  if (person.deceased) return null;
+  const check = person.postingCheck;
+  if (!check) {
+    if (person.links.length === 0) return null;
+    return (
+      <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">
+        Not measured: none of these platforms can be read without an account.
+      </p>
+    );
+  }
+  const labelFor = (url: string) =>
+    person.links.find((l) => l.url === url)?.label;
+  return (
+    <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">
+      Recent posts about the movement (checked {check.checkedAt}):{" "}
+      {check.results.map((r, i) => {
+        const label = labelFor(r.url);
+        const quiet =
+          (Date.parse(check.checkedAt) - Date.parse(r.to)) / DAY >
+          MAX_DAYS_SINCE_LAST_POST;
+        return (
+          <span key={r.url}>
+            {i > 0 && "; "}
+            {platformName[r.platform]}
+            {label && ` (${label})`} {r.onTopic} of the last {r.sampled}
+            {quiet && `, last post ${r.to}`}
+          </span>
+        );
+      })}
+      .
+    </p>
+  );
+}
 
 function LinkPill({ link, name }: { link: PersonLink; name: string }) {
   return (
@@ -111,6 +156,7 @@ function PersonCard({
           ))}
         </div>
       )}
+      <PostingCheckLine person={person} />
       {person.note && (
         <p className="mt-2 text-xs italic text-zinc-500 dark:text-zinc-400">
           {person.note}
@@ -156,9 +202,9 @@ export function PersonList({
   const shown = filtered.filter(
     (p) => platform === null || p.links.some((l) => l.platform === platform),
   );
-  const toFollow = shown.filter((p) => !p.deceased && p.links.length > 0);
+  const toFollow = shown.filter(postsAboutTheMovement);
+  const rarely = shown.filter((p) => !p.deceased && !postsAboutTheMovement(p));
   const toRead = shown.filter((p) => p.deceased);
-  const noChannel = shown.filter((p) => !p.deceased && p.links.length === 0);
 
   const card = (person: Person) => (
     <PersonCard
@@ -221,10 +267,18 @@ export function PersonList({
       )}
       {toFollow.length > 0 && (
         <Section
-          title={`Follow (${toFollow.length})`}
-          blurb="Where each person publishes. Each link was confirmed from their own site, a platform bio that matches them, or (for LinkedIn) a search result naming their organization. Notes flag accounts that have gone quiet; X accounts weren't checked for recent activity."
+          title={`Posts about the movement (${toFollow.length})`}
+          blurb={`People whose recent posts are regularly about co-ops, the solidarity and social economy, the commons, mutual aid, or community ownership. On Bluesky, Mastodon or their newsletter, at least ${MIN_ON_TOPIC_SHARE * 100}% of their recent posts were on these topics, at least ${MIN_ON_TOPIC_PER_MONTH} a month, and they posted in the last ${MAX_DAYS_SINCE_LAST_POST} days. The count is a keyword match, so treat it as a guide. X and LinkedIn can't be read without an account, so links there weren't measured.`}
         >
           {toFollow.map(card)}
+        </Section>
+      )}
+      {rarely.length > 0 && (
+        <Section
+          title={`Known for this work, rarely post about it (${rarely.length})`}
+          blurb="Writers, researchers and organizers whose books, articles and organizations are worth reading, but whose recent posts are mostly about other things, who have gone quiet, or who post only where posts couldn't be measured. Follow them for their wider commentary, not for news of the movement."
+        >
+          {rarely.map(card)}
         </Section>
       )}
       {toRead.length > 0 && (
@@ -233,14 +287,6 @@ export function PersonList({
           blurb="People who have died but whose work is still widely read and cited. Nothing to follow; read them."
         >
           {toRead.map(card)}
-        </Section>
-      )}
-      {noChannel.length > 0 && (
-        <Section
-          title={`No channel found yet (${noChannel.length})`}
-          blurb="People who belong here but have no public channel that could be confirmed. Most publish in books, academic venues, or languages other than English."
-        >
-          {noChannel.map(card)}
         </Section>
       )}
     </div>

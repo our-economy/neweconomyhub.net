@@ -28,6 +28,19 @@
       "url": "https://x.com/KateRaworth"
     }
   ],
+  "postingCheck": {
+    "checkedAt": "2026-12-07",
+    "results": [
+      {
+        "platform": "BLUESKY",
+        "url": "https://bsky.app/profile/kateraworth.bsky.social",
+        "sampled": 42,
+        "onTopic": 1,
+        "from": "2023-08-01",
+        "to": "2026-09-30"
+      }
+    ]
+  },
   "checkedAt": "2026-12-04",
   "sourceType": "AI_GENERATED"
 }
