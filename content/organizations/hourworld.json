@@ -1,0 +1,33 @@
+{
+  "slug": "hourworld",
+  "name": "hOurworld",
+  "description": "A free, donation-supported platform and international directory for community timebanks. In a timebank, members earn one time credit for each hour of service they give a neighbor and spend it on help they need, and every hour is valued equally whatever the work. hOurworld calls itself a cooperative. It grew out of Hour Exchange Portland in Maine in 2006, when its co-founders built their own software because the existing tools weren't meeting the need. Today it runs Time and Talents, the software timebanks use to list offers and requests, record hours, and send members a weekly digest, available in about 20 languages. Starting a timebank or moving an existing one onto it is free, with no annual fees, and it lets members trade across timebanks. Its homepage counts 27,810 members in 306 communities and over 4.2 million hours of service received. For someone looking to take part, the useful page is the searchable directory and map of timebanks, sorted by country, state, and city. It also offers a Train the Trainer program, startup and training materials (much of it drawn from Hour Exchange Portland), and a Timebanking Knowledge Commons that timebankers add to.",
+  "url": "https://hourworld.org/",
+  "tags": ["timebanking", "community", "directory"],
+  "memberCount": 27810,
+  "sourceType": "AI_GENERATED",
+  "geoScope": "INTERNATIONAL",
+  "research": {
+    "checkedAt": "2026-12-07",
+    "events": "NONE_FOUND",
+    "forums": "FOUND_NOT_REPRESENTABLE",
+    "sourcesChecked": [
+      "https://hourworld.org/index.htm",
+      "https://hourworld.org/_Answers.htm",
+      "https://hourworld.org/_Staff.htm",
+      "https://hourworld.org/_Team.htm",
+      "https://hourworld.org/_TimeAndTalents.htm",
+      "https://hourworld.org/_Training.htm",
+      "https://hourworld.org/_FirstSteps.htm",
+      "https://hourworld.org/_getStarted.htm",
+      "https://hourworld.org/_KC.htm",
+      "https://hourworld.org/_Map.htm",
+      "https://hourworld.org/_PayUsForward.htm",
+      "https://thehiveindex.com/communities/hourworld/"
+    ],
+    "notRepresentable": [
+      "The two-way spaces are inside each local timebank on the Time and Talents software: offers and requests, messages, and a weekly digest. That makes 306 separate members-only communities, not one forum, and the way in is the timebank directory (https://tnt2.hourworld.org/TNT2/directory), which this record links to through its description. The Hive Index lists hOurworld as having a forum and chat, which refers to these same in-software features."
+    ],
+    "notes": "No events calendar and no dated events: the only scheduled thing on offer is a Zoom tour of the software, arranged on request. The site advises local timebanks to hold potluck orientations and monthly gatherings, but those belong to each timebank and aren't listed centrally. A web search for hOurworld trainings, webinars, or a Facebook group in 2026 turned up nothing; the results were about Timebanking UK and TimeBanks.org, which are separate organizations. The member, community, and hours figures are the homepage's own live counter, read on the check date. Its pages are mostly old (co-founder Linda Hogan's 2016 resignation letter is still on the founders page), but the copyright reads 2006-2026 and the counter is live."
+  }
+}
