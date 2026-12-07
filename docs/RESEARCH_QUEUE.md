@@ -83,7 +83,6 @@ rather than add a seventh worker-co-op development org.
 | Organization | URL | Why it's on the list | Already spotted |
 | --- | --- | --- | --- |
 | The Democracy Collaborative | https://www.democracycollaborative.org/ | Originated "community wealth building"; the reference think-and-do tank for the whole US field | — |
-| Seed Commons | https://seedcommons.org/ | National non-extractive finance cooperative; the capital side of the worker co-ops already indexed | — |
 | Grassroots Economic Organizing (GEO) | https://geo.coop/ | Worker-owned media collective covering this space; a discovery source for future passes as much as a record | — |
 | Sustainable Economies Law Center | https://www.theselc.org/ | Legal infrastructure for co-ops, land trusts, worker ownership | Active events calendar, incl. recurring "Legal Cafe" sessions — a natural `Event.recurrence` case ⚠️ **Blocked to agents as of 2026-10-21:** Cloudflare's bot check rejects curl and headless Chromium alike — this pass needs a person, or an agent with a real browser session. |
 | ICA Group | https://ica-group.org/ | Oldest US worker-co-op development nonprofit; frequent partner of orgs already indexed | URL **not yet verified** — confirm before the pass |
@@ -94,6 +93,17 @@ came out of it, not yet researched: the **Minnesota Cooperative Summit**
 (July 28-29, 2027, Mankato — has its own website) and **Cooperative
 Network** (WI/MN co-op association; annual meeting December 1-2, 2026,
 Eau Claire), both seen on CoMinnesota's events page.
+
+Researched 2026-12-07 and removed from the table: **Seed Commons** (record
+`seed-commons`). Its network page lists 39 member organizations, which
+makes it a lead list for local co-op ecosystems. Already indexed: L.A. Co-op
+Lab, Cooperation New Orleans, Boston Ujima Project. Not yet researched:
+the **Baltimore Roundtable for Economic Democracy** (BRED, its biggest
+lender), **Co-op Cincy**, **PODER Emma** (Asheville), **Cooperation
+Richmond**, **Cooperation Buffalo**, **Co-op Dayton**, **Beloved Community
+Incubator** (DC), **Detroit Community Wealth Fund**, the **Federation of
+Southern Cooperatives**, **The Working World**, and the **Right to the City
+Alliance**. The full list is at https://seedcommons.org/our-network.
 
 Dedup cautions for this batch:
 

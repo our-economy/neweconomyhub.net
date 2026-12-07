@@ -7,8 +7,10 @@
     "worker-cooperatives"
   ],
   "geoScope": "US",
+  "organizationSlugs": [
+    "seed-commons"
+  ],
   "affiliations": [
-    "Seed Commons",
     "Red Emma's"
   ],
   "links": [
